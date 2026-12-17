@@ -1,48 +1,40 @@
 {
-  "generated_at": "2026-12-16T23:01:06.413108+00:00",
+  "generated_at": "2026-12-17T19:13:20.479736+00:00",
   "currency": "EGP",
   "stocks": [
     {
       "symbol": "COMI.CA",
       "name": "البنك التجاري الدولي CIB",
       "sector": "بنوك",
-      "close": 124.98,
-      "change_pct": 0.14,
-      "date": "2026-12-14",
+      "close": 122.65,
+      "change_pct": -0.75,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 42.82,
-        "macd": -0.26,
-        "macd_signal": -0.16,
-        "macd_hist": -0.1,
-        "sma_20": 125.93,
-        "sma_50": 125.23,
-        "sma_200": 130.68,
-        "ema_12": 125.63,
-        "ema_26": 125.89,
-        "bb_upper": 128.19,
-        "bb_lower": 123.67,
+        "rsi": 42.37,
+        "macd": -0.59,
+        "macd_signal": -0.29,
+        "macd_hist": -0.3,
+        "sma_20": 125.43,
+        "sma_50": 125.1,
+        "sma_200": 130.57,
+        "ema_12": 124.91,
+        "ema_26": 125.49,
+        "bb_upper": 127.77,
+        "bb_lower": 123.09,
         "bb_width": 0.04,
-        "stoch_k": 44.12,
-        "stoch_d": 35.48,
-        "volume_ratio": 1.32,
-        "obv": 365580211.0,
-        "obv_sma_20": 368190448.2,
-        "roc_10": 0.79,
-        "atr": 1.94,
-        "adx": 13.12,
-        "williams_r": -55.88,
-        "mfi": 30.56,
-        "cmf": -0.15
+        "stoch_k": 10.38,
+        "stoch_d": 23.76,
+        "volume_ratio": 1.22,
+        "obv": 367878637.0,
+        "obv_sma_20": 374802139.3,
+        "roc_10": -2.58,
+        "atr": 1.92,
+        "adx": 14.71,
+        "williams_r": -89.62,
+        "mfi": 28.28,
+        "cmf": -0.18
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 76.05
-        },
-        {
-          "date": "2025-06-18",
-          "close": 76.25
-        },
         {
           "date": "2025-06-19",
           "close": 74.93
@@ -1494,24 +1486,34 @@
         {
           "date": "2026-12-14",
           "close": 124.98
+        },
+        {
+          "date": "2026-12-15",
+          "close": 123.58
+        },
+        {
+          "date": "2026-12-16",
+          "close": 122.65
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.386,
-        "score": 0.054,
-        "prob_buy": 0.386,
-        "prob_hold": 0.283,
-        "prob_sell": 0.332,
+        "confidence": 0.339,
+        "score": 0.005,
+        "prob_buy": 0.339,
+        "prob_hold": 0.326,
+        "prob_sell": 0.335,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 13 (السوق يتأرجح — لا اتجاه واضح)"
+          "ADX عند 15 (السوق يتأرجح — لا اتجاه واضح)",
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
+          "CMF عند -0.18 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 124.98,
-          "stop_loss": 122.06,
-          "take_profit": 128.1,
+          "entry": 122.65,
+          "stop_loss": 119.77,
+          "take_profit": 125.72,
           "atr_pct": 1.56,
           "level": "low"
         },
@@ -1525,18 +1527,20 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.59,
-        "score": 0.221,
-        "prob_buy": 0.315,
-        "prob_hold": 0.59,
-        "prob_sell": 0.094,
+        "confidence": 0.536,
+        "score": 0.258,
+        "prob_buy": 0.361,
+        "prob_hold": 0.536,
+        "prob_sell": 0.103,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 13 (السوق يتأرجح — لا اتجاه واضح)"
+          "ADX عند 15 (السوق يتأرجح — لا اتجاه واضح)",
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
+          "CMF عند -0.18 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 124.98,
+          "entry": 122.65,
           "stop_loss": null,
           "take_profit": null,
           "atr_pct": 1.56,
@@ -1555,43 +1559,35 @@
       "symbol": "CCAP.CA",
       "name": "القلعة للاستثمارات المالية",
       "sector": "استثمار",
-      "close": 5.59,
-      "change_pct": -2.95,
-      "date": "2026-12-14",
+      "close": 5.53,
+      "change_pct": -1.78,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 47.37,
-        "macd": -0.13,
-        "macd_signal": -0.14,
+        "rsi": 50.3,
+        "macd": -0.12,
+        "macd_signal": -0.13,
         "macd_hist": 0.01,
-        "sma_20": 5.69,
-        "sma_50": 5.97,
-        "sma_200": 5.23,
-        "ema_12": 5.6,
-        "ema_26": 5.73,
-        "bb_upper": 6.14,
-        "bb_lower": 5.23,
-        "bb_width": 0.16,
-        "stoch_k": 50.0,
-        "stoch_d": 44.76,
-        "volume_ratio": 2.06,
-        "obv": 7720158554.0,
-        "obv_sma_20": 7787790954.75,
-        "roc_10": -3.79,
+        "sma_20": 5.63,
+        "sma_50": 5.93,
+        "sma_200": 5.25,
+        "ema_12": 5.59,
+        "ema_26": 5.71,
+        "bb_upper": 5.95,
+        "bb_lower": 5.31,
+        "bb_width": 0.11,
+        "stoch_k": 41.43,
+        "stoch_d": 49.05,
+        "volume_ratio": 0.99,
+        "obv": 7711368076.0,
+        "obv_sma_20": 7767682978.25,
+        "roc_10": -3.34,
         "atr": 0.22,
-        "adx": 22.18,
-        "williams_r": -50.0,
-        "mfi": 58.86,
-        "cmf": -0.25
+        "adx": 20.29,
+        "williams_r": -58.57,
+        "mfi": 66.41,
+        "cmf": -0.23
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 2.51
-        },
-        {
-          "date": "2025-06-18",
-          "close": 2.55
-        },
         {
           "date": "2025-06-19",
           "close": 2.46
@@ -3043,26 +3039,33 @@
         {
           "date": "2026-12-14",
           "close": 5.59
+        },
+        {
+          "date": "2026-12-15",
+          "close": 5.63
+        },
+        {
+          "date": "2026-12-16",
+          "close": 5.53
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.397,
-        "score": 0.162,
-        "prob_buy": 0.397,
-        "prob_hold": 0.368,
-        "prob_sell": 0.235,
+        "confidence": 0.374,
+        "score": 0.119,
+        "prob_buy": 0.374,
+        "prob_hold": 0.372,
+        "prob_sell": 0.255,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
-          "CMF عند -0.25 (ضغط بيعي قوي)",
-          "حجم تداول مرتفع (2.1× المتوسط)"
+          "CMF عند -0.23 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 5.59,
-          "stop_loss": 5.26,
-          "take_profit": 5.73,
-          "atr_pct": 3.97,
+          "entry": 5.53,
+          "stop_loss": 5.2,
+          "take_profit": 5.67,
+          "atr_pct": 3.94,
           "level": "medium"
         },
         "source": "ml",
@@ -3075,22 +3078,21 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.629,
-        "score": 0.512,
-        "prob_buy": 0.629,
-        "prob_hold": 0.253,
-        "prob_sell": 0.117,
+        "confidence": 0.649,
+        "score": 0.566,
+        "prob_buy": 0.649,
+        "prob_hold": 0.268,
+        "prob_sell": 0.083,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
-          "CMF عند -0.25 (ضغط بيعي قوي)",
-          "حجم تداول مرتفع (2.1× المتوسط)"
+          "CMF عند -0.23 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 5.59,
-          "stop_loss": 5.26,
-          "take_profit": 6.15,
-          "atr_pct": 3.97,
+          "entry": 5.53,
+          "stop_loss": 5.2,
+          "take_profit": 6.08,
+          "atr_pct": 3.94,
           "level": "medium"
         },
         "source": "ml",
@@ -3106,9 +3108,9 @@
       "symbol": "EAST.CA",
       "name": "ايسترن كومباني (الشرقية للدخان)",
       "sector": "سلع استهلاكية",
-      "close": 33.29,
-      "change_pct": -1.94,
-      "date": "2026-12-14",
+      "close": 33.43,
+      "change_pct": -1.68,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 65.77,
         "macd": 0.77,
@@ -3125,8 +3127,8 @@
         "stoch_k": 66.21,
         "stoch_d": 67.69,
         "volume_ratio": 0.46,
-        "obv": 68732787.0,
-        "obv_sma_20": 73362392.9,
+        "obv": 70838210.0,
+        "obv_sma_20": 75467815.9,
         "roc_10": 1.68,
         "atr": 1.3,
         "adx": 18.07,
@@ -3135,14 +3137,6 @@
         "cmf": 0.51
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 26.98
-        },
-        {
-          "date": "2025-06-18",
-          "close": 26.18
-        },
         {
           "date": "2025-06-19",
           "close": 25.14
@@ -4594,15 +4588,23 @@
         {
           "date": "2026-12-14",
           "close": 33.29
+        },
+        {
+          "date": "2026-12-15",
+          "close": 34.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 33.43
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.389,
-        "score": -0.057,
-        "prob_buy": 0.277,
-        "prob_hold": 0.389,
-        "prob_sell": 0.334,
+        "confidence": 0.38,
+        "score": -0.03,
+        "prob_buy": 0.295,
+        "prob_hold": 0.38,
+        "prob_sell": 0.325,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -4626,11 +4628,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.388,
-        "score": -0.043,
-        "prob_buy": 0.284,
-        "prob_hold": 0.388,
-        "prob_sell": 0.327,
+        "confidence": 0.415,
+        "score": -0.119,
+        "prob_buy": 0.233,
+        "prob_hold": 0.415,
+        "prob_sell": 0.352,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -4657,43 +4659,35 @@
       "symbol": "HRHO.CA",
       "name": "المجموعة المالية هيرميس",
       "sector": "خدمات مالية",
-      "close": 24.41,
-      "change_pct": -2.98,
-      "date": "2026-12-14",
+      "close": 24.63,
+      "change_pct": -2.42,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 34.91,
-        "macd": 0.22,
-        "macd_signal": 0.46,
-        "macd_hist": -0.24,
-        "sma_20": 26.1,
-        "sma_50": 25.21,
-        "sma_200": 26.22,
-        "ema_12": 25.99,
-        "ema_26": 25.77,
-        "bb_upper": 27.84,
-        "bb_lower": 24.36,
-        "bb_width": 0.13,
-        "stoch_k": 2.91,
-        "stoch_d": 14.99,
-        "volume_ratio": 0.56,
-        "obv": 899776861.0,
-        "obv_sma_20": 897383736.9,
-        "roc_10": -7.19,
-        "atr": 0.81,
-        "adx": 15.88,
-        "williams_r": -97.09,
-        "mfi": 70.46,
-        "cmf": 0.1
+        "rsi": 32.17,
+        "macd": 0.03,
+        "macd_signal": 0.32,
+        "macd_hist": -0.29,
+        "sma_20": 26.13,
+        "sma_50": 25.16,
+        "sma_200": 26.18,
+        "ema_12": 25.68,
+        "ema_26": 25.65,
+        "bb_upper": 27.75,
+        "bb_lower": 24.5,
+        "bb_width": 0.12,
+        "stoch_k": 10.86,
+        "stoch_d": 14.02,
+        "volume_ratio": 0.2,
+        "obv": 902974048.0,
+        "obv_sma_20": 902900266.8,
+        "roc_10": -7.23,
+        "atr": 0.79,
+        "adx": 17.07,
+        "williams_r": -89.14,
+        "mfi": 54.72,
+        "cmf": 0.05
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 24.97
-        },
-        {
-          "date": "2025-06-18",
-          "close": 24.48
-        },
         {
           "date": "2025-06-19",
           "close": 23.81
@@ -6145,26 +6139,34 @@
         {
           "date": "2026-12-14",
           "close": 24.41
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25.24
+        },
+        {
+          "date": "2026-12-16",
+          "close": 24.63
         }
       ],
       "short_term": {
-        "signal": "sell",
-        "confidence": 0.394,
-        "score": -0.125,
-        "prob_buy": 0.269,
-        "prob_hold": 0.337,
-        "prob_sell": 0.394,
+        "signal": "hold",
+        "confidence": 0.393,
+        "score": -0.043,
+        "prob_buy": 0.282,
+        "prob_hold": 0.393,
+        "prob_sell": 0.325,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
+          "ADX عند 17 (السوق يتأرجح — لا اتجاه واضح)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 24.41,
-          "stop_loss": 25.62,
-          "take_profit": 23.8,
-          "atr_pct": 3.3,
+          "entry": 24.63,
+          "stop_loss": null,
+          "take_profit": null,
+          "atr_pct": 3.21,
           "level": "medium"
         },
         "source": "ml",
@@ -6176,23 +6178,23 @@
         }
       },
       "long_term": {
-        "signal": "sell",
-        "confidence": 0.437,
-        "score": -0.28,
-        "prob_buy": 0.157,
-        "prob_hold": 0.406,
-        "prob_sell": 0.437,
+        "signal": "hold",
+        "confidence": 0.449,
+        "score": -0.208,
+        "prob_buy": 0.171,
+        "prob_hold": 0.449,
+        "prob_sell": 0.38,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
+          "ADX عند 17 (السوق يتأرجح — لا اتجاه واضح)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 24.41,
-          "stop_loss": 25.62,
-          "take_profit": 21.97,
-          "atr_pct": 3.3,
+          "entry": 24.63,
+          "stop_loss": null,
+          "take_profit": null,
+          "atr_pct": 3.21,
           "level": "medium"
         },
         "source": "ml",
@@ -6208,43 +6210,35 @@
       "symbol": "TMGH.CA",
       "name": "مجموعة طلعت مصطفى",
       "sector": "عقارات",
-      "close": 84.01,
-      "change_pct": -2.37,
-      "date": "2026-12-14",
+      "close": 81.25,
+      "change_pct": -3.98,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 63.2,
-        "macd": 0.97,
-        "macd_signal": 0.76,
-        "macd_hist": 0.21,
-        "sma_20": 84.16,
-        "sma_50": 84.03,
-        "sma_200": 90.47,
-        "ema_12": 86.06,
-        "ema_26": 85.09,
-        "bb_upper": 92.09,
-        "bb_lower": 76.23,
+        "rsi": 53.97,
+        "macd": 0.36,
+        "macd_signal": 0.68,
+        "macd_hist": -0.32,
+        "sma_20": 84.21,
+        "sma_50": 83.79,
+        "sma_200": 90.37,
+        "ema_12": 85.13,
+        "ema_26": 84.77,
+        "bb_upper": 92.17,
+        "bb_lower": 76.25,
         "bb_width": 0.19,
-        "stoch_k": 49.6,
-        "stoch_d": 62.27,
-        "volume_ratio": 0.76,
-        "obv": 498992735.0,
-        "obv_sma_20": 485487573.25,
-        "roc_10": -2.31,
-        "atr": 2.84,
-        "adx": 21.49,
-        "williams_r": -50.4,
-        "mfi": 74.89,
-        "cmf": 0.17
+        "stoch_k": 15.24,
+        "stoch_d": 37.52,
+        "volume_ratio": 0.51,
+        "obv": 499263723.0,
+        "obv_sma_20": 489182809.3,
+        "roc_10": -5.08,
+        "atr": 2.95,
+        "adx": 20.13,
+        "williams_r": -84.76,
+        "mfi": 74.8,
+        "cmf": 0.2
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 53.56
-        },
-        {
-          "date": "2025-06-18",
-          "close": 54.3
-        },
         {
           "date": "2025-06-19",
           "close": 51.14
@@ -7696,25 +7690,34 @@
         {
           "date": "2026-12-14",
           "close": 84.01
+        },
+        {
+          "date": "2026-12-15",
+          "close": 84.62
+        },
+        {
+          "date": "2026-12-16",
+          "close": 81.25
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.394,
-        "score": -0.017,
-        "prob_buy": 0.294,
-        "prob_hold": 0.394,
-        "prob_sell": 0.312,
+        "confidence": 0.391,
+        "score": -0.002,
+        "prob_buy": 0.303,
+        "prob_hold": 0.391,
+        "prob_sell": 0.305,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "CMF عند +0.17 (ضغط شرائي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
+          "CMF عند +0.20 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 84.01,
+          "entry": 81.25,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 3.37,
+          "atr_pct": 3.64,
           "level": "medium"
         },
         "source": "ml",
@@ -7727,21 +7730,22 @@
       },
       "long_term": {
         "signal": "sell",
-        "confidence": 0.551,
-        "score": -0.386,
-        "prob_buy": 0.165,
-        "prob_hold": 0.284,
-        "prob_sell": 0.551,
+        "confidence": 0.581,
+        "score": -0.451,
+        "prob_buy": 0.13,
+        "prob_hold": 0.288,
+        "prob_sell": 0.581,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "CMF عند +0.17 (ضغط شرائي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
+          "CMF عند +0.20 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 84.01,
-          "stop_loss": 88.26,
-          "take_profit": 75.61,
-          "atr_pct": 3.37,
+          "entry": 81.25,
+          "stop_loss": 85.68,
+          "take_profit": 73.12,
+          "atr_pct": 3.64,
           "level": "medium"
         },
         "source": "ml",
@@ -7757,9 +7761,9 @@
       "symbol": "SWDY.CA",
       "name": "السويدي إليكتريك",
       "sector": "صناعات",
-      "close": 107.55,
-      "change_pct": -3.54,
-      "date": "2026-12-14",
+      "close": 109.0,
+      "change_pct": 1.58,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 66.04,
         "macd": 1.19,
@@ -7776,8 +7780,8 @@
         "stoch_k": 62.85,
         "stoch_d": 58.3,
         "volume_ratio": 0.65,
-        "obv": 352864618.0,
-        "obv_sma_20": 352130440.7,
+        "obv": 356363934.0,
+        "obv_sma_20": 355629756.7,
         "roc_10": -0.77,
         "atr": 4.09,
         "adx": 16.26,
@@ -7786,14 +7790,6 @@
         "cmf": 0.23
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 74.42
-        },
-        {
-          "date": "2025-06-18",
-          "close": 73.04
-        },
         {
           "date": "2025-06-19",
           "close": 71.52
@@ -9245,15 +9241,23 @@
         {
           "date": "2026-12-14",
           "close": 107.55
+        },
+        {
+          "date": "2026-12-15",
+          "close": 107.3
+        },
+        {
+          "date": "2026-12-16",
+          "close": 109.0
         }
       ],
       "short_term": {
         "signal": "sell",
-        "confidence": 0.416,
-        "score": -0.141,
-        "prob_buy": 0.275,
-        "prob_hold": 0.309,
-        "prob_sell": 0.416,
+        "confidence": 0.379,
+        "score": -0.071,
+        "prob_buy": 0.308,
+        "prob_hold": 0.313,
+        "prob_sell": 0.379,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -9277,11 +9281,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.537,
-        "score": 0.409,
-        "prob_buy": 0.537,
-        "prob_hold": 0.335,
-        "prob_sell": 0.128,
+        "confidence": 0.596,
+        "score": 0.482,
+        "prob_buy": 0.596,
+        "prob_hold": 0.29,
+        "prob_sell": 0.114,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -9308,9 +9312,9 @@
       "symbol": "FWRY.CA",
       "name": "فوري للتكنولوجيا",
       "sector": "تكنولوجيا مالية",
-      "close": 17.5,
-      "change_pct": -2.62,
-      "date": "2026-12-14",
+      "close": 17.06,
+      "change_pct": -2.23,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 64.48,
         "macd": -0.21,
@@ -9327,8 +9331,8 @@
         "stoch_k": 58.19,
         "stoch_d": 57.99,
         "volume_ratio": 0.28,
-        "obv": 2112648179.0,
-        "obv_sma_20": 2123000133.05,
+        "obv": 2102598718.0,
+        "obv_sma_20": 2112950672.05,
         "roc_10": 0.23,
         "atr": 0.59,
         "adx": 27.27,
@@ -9337,14 +9341,6 @@
         "cmf": 0.07
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 10.62
-        },
-        {
-          "date": "2025-06-18",
-          "close": 11.06
-        },
         {
           "date": "2025-06-19",
           "close": 11.06
@@ -10796,23 +10792,31 @@
         {
           "date": "2026-12-14",
           "close": 17.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 17.45
+        },
+        {
+          "date": "2026-12-16",
+          "close": 17.06
         }
       ],
       "short_term": {
-        "signal": "buy",
-        "confidence": 0.379,
-        "score": 0.116,
-        "prob_buy": 0.379,
-        "prob_hold": 0.358,
-        "prob_sell": 0.263,
+        "signal": "hold",
+        "confidence": 0.374,
+        "score": 0.091,
+        "prob_buy": 0.358,
+        "prob_hold": 0.374,
+        "prob_sell": 0.267,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
         ],
         "risk": {
           "entry": 17.25,
-          "stop_loss": 16.36,
-          "take_profit": 17.68,
+          "stop_loss": null,
+          "take_profit": null,
           "atr_pct": 3.44,
           "level": "medium"
         },
@@ -10826,11 +10830,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.498,
-        "score": 0.016,
-        "prob_buy": 0.259,
-        "prob_hold": 0.498,
-        "prob_sell": 0.243,
+        "confidence": 0.46,
+        "score": -0.056,
+        "prob_buy": 0.242,
+        "prob_hold": 0.46,
+        "prob_sell": 0.298,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -10855,43 +10859,35 @@
       "symbol": "ADIB.CA",
       "name": "مصرف أبوظبي الإسلامي - مصر",
       "sector": "بنوك",
-      "close": 45.2,
-      "change_pct": -1.74,
-      "date": "2026-12-14",
+      "close": 44.32,
+      "change_pct": -2.59,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 43.69,
-        "macd": -0.35,
-        "macd_signal": -0.2,
-        "macd_hist": -0.16,
-        "sma_20": 46.82,
-        "sma_50": 47.06,
-        "sma_200": 46.95,
-        "ema_12": 46.76,
-        "ema_26": 47.11,
-        "bb_upper": 48.64,
-        "bb_lower": 45.0,
-        "bb_width": 0.08,
-        "stoch_k": 9.88,
-        "stoch_d": 23.95,
-        "volume_ratio": 0.61,
-        "obv": 190821644.0,
-        "obv_sma_20": 188078050.15,
-        "roc_10": -6.75,
-        "atr": 1.08,
-        "adx": 18.23,
-        "williams_r": -90.12,
-        "mfi": 77.48,
-        "cmf": 0.29
+        "rsi": 40.5,
+        "macd": -0.57,
+        "macd_signal": -0.31,
+        "macd_hist": -0.27,
+        "sma_20": 46.61,
+        "sma_50": 46.88,
+        "sma_200": 46.98,
+        "ema_12": 46.22,
+        "ema_26": 46.79,
+        "bb_upper": 48.79,
+        "bb_lower": 44.44,
+        "bb_width": 0.09,
+        "stoch_k": 1.31,
+        "stoch_d": 9.49,
+        "volume_ratio": 1.33,
+        "obv": 190543171.0,
+        "obv_sma_20": 188263835.35,
+        "roc_10": -7.28,
+        "atr": 1.12,
+        "adx": 20.02,
+        "williams_r": -98.69,
+        "mfi": 76.24,
+        "cmf": 0.26
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 21.2
-        },
-        {
-          "date": "2025-06-18",
-          "close": 21.5
-        },
         {
           "date": "2025-06-19",
           "close": 21.5
@@ -12343,27 +12339,34 @@
         {
           "date": "2026-12-14",
           "close": 45.2
+        },
+        {
+          "date": "2026-12-15",
+          "close": 45.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 44.32
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.433,
-        "score": -0.108,
-        "prob_buy": 0.23,
-        "prob_hold": 0.433,
-        "prob_sell": 0.338,
+        "confidence": 0.408,
+        "score": -0.087,
+        "prob_buy": 0.252,
+        "prob_hold": 0.408,
+        "prob_sell": 0.339,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "ADX عند 18 (السوق يتأرجح — لا اتجاه واضح)",
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند +0.29 (ضغط شرائي قوي)"
+          "CMF عند +0.26 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 45.2,
+          "entry": 44.32,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 2.38,
+          "atr_pct": 2.52,
           "level": "medium"
         },
         "source": "ml",
@@ -12376,23 +12379,22 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.489,
-        "score": 0.097,
-        "prob_buy": 0.304,
-        "prob_hold": 0.489,
-        "prob_sell": 0.207,
+        "confidence": 0.475,
+        "score": 0.073,
+        "prob_buy": 0.299,
+        "prob_hold": 0.475,
+        "prob_sell": 0.226,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "ADX عند 18 (السوق يتأرجح — لا اتجاه واضح)",
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند +0.29 (ضغط شرائي قوي)"
+          "CMF عند +0.26 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 45.2,
+          "entry": 44.32,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 2.38,
+          "atr_pct": 2.52,
           "level": "medium"
         },
         "source": "ml",
@@ -12408,43 +12410,35 @@
       "symbol": "HDBK.CA",
       "name": "بنك التعمير والإسكان",
       "sector": "بنوك",
-      "close": 95.06,
-      "change_pct": -3.14,
-      "date": "2026-12-14",
+      "close": 92.73,
+      "change_pct": -1.27,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 34.12,
-        "macd": -1.28,
-        "macd_signal": -0.55,
-        "macd_hist": -0.74,
-        "sma_20": 102.2,
-        "sma_50": 101.56,
-        "sma_200": 112.93,
-        "ema_12": 99.78,
-        "ema_26": 101.07,
-        "bb_upper": 109.43,
-        "bb_lower": 94.96,
-        "bb_width": 0.14,
-        "stoch_k": 18.36,
-        "stoch_d": 11.7,
-        "volume_ratio": 0.46,
-        "obv": 74512179.0,
-        "obv_sma_20": 73989345.35,
-        "roc_10": -9.41,
-        "atr": 3.35,
-        "adx": 21.47,
-        "williams_r": -81.64,
-        "mfi": 64.69,
-        "cmf": 0.36
+        "rsi": 35.7,
+        "macd": -2.02,
+        "macd_signal": -1.02,
+        "macd_hist": -1.0,
+        "sma_20": 100.7,
+        "sma_50": 100.85,
+        "sma_200": 112.89,
+        "ema_12": 97.94,
+        "ema_26": 99.96,
+        "bb_upper": 108.5,
+        "bb_lower": 92.91,
+        "bb_width": 0.15,
+        "stoch_k": 5.64,
+        "stoch_d": 11.57,
+        "volume_ratio": 0.22,
+        "obv": 74804526.0,
+        "obv_sma_20": 74638090.15,
+        "roc_10": -7.53,
+        "atr": 3.16,
+        "adx": 24.42,
+        "williams_r": -94.36,
+        "mfi": 66.62,
+        "cmf": 0.34
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 60.72
-        },
-        {
-          "date": "2025-06-18",
-          "close": 61.18
-        },
         {
           "date": "2025-06-19",
           "close": 59.52
@@ -13896,26 +13890,34 @@
         {
           "date": "2026-12-14",
           "close": 95.06
+        },
+        {
+          "date": "2026-12-15",
+          "close": 93.92
+        },
+        {
+          "date": "2026-12-16",
+          "close": 92.73
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.347,
-        "score": 0.039,
-        "prob_buy": 0.347,
-        "prob_hold": 0.344,
-        "prob_sell": 0.308,
+        "confidence": 0.392,
+        "score": 0.11,
+        "prob_buy": 0.392,
+        "prob_hold": 0.326,
+        "prob_sell": 0.282,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند +0.36 (ضغط شرائي قوي)"
+          "CMF عند +0.34 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 95.06,
-          "stop_loss": 90.04,
-          "take_profit": 97.44,
-          "atr_pct": 3.52,
+          "entry": 92.73,
+          "stop_loss": 88.0,
+          "take_profit": 95.05,
+          "atr_pct": 3.4,
           "level": "medium"
         },
         "source": "ml",
@@ -13928,22 +13930,22 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.7,
-        "score": 0.577,
-        "prob_buy": 0.7,
-        "prob_hold": 0.176,
-        "prob_sell": 0.123,
+        "confidence": 0.731,
+        "score": 0.634,
+        "prob_buy": 0.731,
+        "prob_hold": 0.173,
+        "prob_sell": 0.097,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند +0.36 (ضغط شرائي قوي)"
+          "CMF عند +0.34 (ضغط شرائي قوي)"
         ],
         "risk": {
-          "entry": 95.06,
-          "stop_loss": 90.04,
-          "take_profit": 104.57,
-          "atr_pct": 3.52,
+          "entry": 92.73,
+          "stop_loss": 88.0,
+          "take_profit": 102.0,
+          "atr_pct": 3.4,
           "level": "medium"
         },
         "source": "ml",
@@ -13959,43 +13961,35 @@
       "symbol": "PHDC.CA",
       "name": "بالم هيلز للتعمير",
       "sector": "عقارات",
-      "close": 11.0,
-      "change_pct": -2.4,
-      "date": "2026-12-14",
+      "close": 10.76,
+      "change_pct": -2.18,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 38.53,
-        "macd": -0.19,
+        "rsi": 37.17,
+        "macd": -0.23,
         "macd_signal": -0.21,
-        "macd_hist": 0.02,
-        "sma_20": 11.32,
-        "sma_50": 11.84,
-        "sma_200": 12.58,
-        "ema_12": 11.28,
-        "ema_26": 11.47,
-        "bb_upper": 11.69,
-        "bb_lower": 10.95,
-        "bb_width": 0.07,
-        "stoch_k": 9.78,
-        "stoch_d": 25.48,
-        "volume_ratio": 0.68,
-        "obv": 3533186962.0,
-        "obv_sma_20": 3538270214.25,
-        "roc_10": -1.52,
-        "atr": 0.32,
-        "adx": 19.5,
-        "williams_r": -90.22,
-        "mfi": 61.25,
-        "cmf": -0.18
+        "macd_hist": -0.01,
+        "sma_20": 11.26,
+        "sma_50": 11.75,
+        "sma_200": 12.6,
+        "ema_12": 11.16,
+        "ema_26": 11.39,
+        "bb_upper": 11.7,
+        "bb_lower": 10.81,
+        "bb_width": 0.08,
+        "stoch_k": 7.84,
+        "stoch_d": 16.33,
+        "volume_ratio": 0.38,
+        "obv": 3511159115.0,
+        "obv_sma_20": 3518692681.25,
+        "roc_10": -5.28,
+        "atr": 0.33,
+        "adx": 20.43,
+        "williams_r": -92.16,
+        "mfi": 54.25,
+        "cmf": -0.16
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 7.71
-        },
-        {
-          "date": "2025-06-18",
-          "close": 7.83
-        },
         {
           "date": "2025-06-19",
           "close": 7.75
@@ -15447,27 +15441,34 @@
         {
           "date": "2026-12-14",
           "close": 11.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 11.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 10.76
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.396,
-        "score": 0.157,
-        "prob_buy": 0.396,
-        "prob_hold": 0.365,
-        "prob_sell": 0.239,
+        "confidence": 0.403,
+        "score": 0.131,
+        "prob_buy": 0.403,
+        "prob_hold": 0.326,
+        "prob_sell": 0.272,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 20 (السوق يتأرجح — لا اتجاه واضح)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.18 (ضغط بيعي قوي)"
+          "CMF عند -0.16 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 11.0,
-          "stop_loss": 10.51,
-          "take_profit": 11.27,
-          "atr_pct": 2.95,
+          "entry": 10.76,
+          "stop_loss": 10.26,
+          "take_profit": 11.03,
+          "atr_pct": 3.08,
           "level": "medium"
         },
         "source": "ml",
@@ -15480,23 +15481,22 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.409,
-        "score": 0.005,
-        "prob_buy": 0.409,
-        "prob_hold": 0.187,
-        "prob_sell": 0.404,
+        "confidence": 0.426,
+        "score": 0.076,
+        "prob_buy": 0.426,
+        "prob_hold": 0.224,
+        "prob_sell": 0.35,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "ADX عند 20 (السوق يتأرجح — لا اتجاه واضح)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.18 (ضغط بيعي قوي)"
+          "CMF عند -0.16 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 11.0,
-          "stop_loss": 10.51,
-          "take_profit": 12.1,
-          "atr_pct": 2.95,
+          "entry": 10.76,
+          "stop_loss": 10.26,
+          "take_profit": 11.84,
+          "atr_pct": 3.08,
           "level": "medium"
         },
         "source": "ml",
@@ -15512,43 +15512,35 @@
       "symbol": "OCDI.CA",
       "name": "سوديك - مدينة السادس من أكتوبر",
       "sector": "عقارات",
-      "close": 23.16,
-      "change_pct": -5.47,
-      "date": "2026-12-14",
+      "close": 23.0,
+      "change_pct": 0.88,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 44.75,
-        "macd": -0.15,
-        "macd_signal": -0.08,
-        "macd_hist": -0.07,
-        "sma_20": 24.61,
-        "sma_50": 24.9,
-        "sma_200": 24.71,
-        "ema_12": 24.67,
-        "ema_26": 24.82,
-        "bb_upper": 26.62,
-        "bb_lower": 22.6,
-        "bb_width": 0.16,
-        "stoch_k": 5.77,
-        "stoch_d": 40.07,
-        "volume_ratio": 0.83,
-        "obv": 185943888.0,
-        "obv_sma_20": 184695238.35,
-        "roc_10": -5.62,
-        "atr": 0.82,
-        "adx": 22.41,
-        "williams_r": -94.23,
-        "mfi": 54.92,
-        "cmf": 0.04
+        "rsi": 45.22,
+        "macd": -0.38,
+        "macd_signal": -0.18,
+        "macd_hist": -0.2,
+        "sma_20": 24.35,
+        "sma_50": 24.72,
+        "sma_200": 24.73,
+        "ema_12": 24.17,
+        "ema_26": 24.55,
+        "bb_upper": 26.51,
+        "bb_lower": 22.2,
+        "bb_width": 0.18,
+        "stoch_k": 20.51,
+        "stoch_d": 13.89,
+        "volume_ratio": 0.3,
+        "obv": 185307977.0,
+        "obv_sma_20": 185106808.85,
+        "roc_10": -11.47,
+        "atr": 0.85,
+        "adx": 25.42,
+        "williams_r": -79.49,
+        "mfi": 58.2,
+        "cmf": 0.0
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 56.11
-        },
-        {
-          "date": "2025-06-18",
-          "close": 55.12
-        },
         {
           "date": "2025-06-19",
           "close": 54.0
@@ -17000,25 +16992,32 @@
         {
           "date": "2026-12-14",
           "close": 23.16
+        },
+        {
+          "date": "2026-12-15",
+          "close": 22.8
+        },
+        {
+          "date": "2026-12-16",
+          "close": 23.0
         }
       ],
       "short_term": {
-        "signal": "hold",
-        "confidence": 0.348,
-        "score": 0.038,
-        "prob_buy": 0.345,
-        "prob_hold": 0.348,
-        "prob_sell": 0.307,
+        "signal": "buy",
+        "confidence": 0.378,
+        "score": 0.102,
+        "prob_buy": 0.378,
+        "prob_hold": 0.346,
+        "prob_sell": 0.276,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
         ],
         "risk": {
-          "entry": 23.16,
-          "stop_loss": null,
-          "take_profit": null,
-          "atr_pct": 3.53,
+          "entry": 23.0,
+          "stop_loss": 21.72,
+          "take_profit": 23.57,
+          "atr_pct": 3.71,
           "level": "medium"
         },
         "source": "ml",
@@ -17031,21 +17030,20 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.45,
-        "score": -0.043,
-        "prob_buy": 0.253,
-        "prob_hold": 0.45,
-        "prob_sell": 0.297,
+        "confidence": 0.466,
+        "score": -0.03,
+        "prob_buy": 0.252,
+        "prob_hold": 0.466,
+        "prob_sell": 0.282,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
         ],
         "risk": {
-          "entry": 23.16,
+          "entry": 23.0,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 3.53,
+          "atr_pct": 3.71,
           "level": "medium"
         },
         "source": "ml",
@@ -17061,43 +17059,35 @@
       "symbol": "MASR.CA",
       "name": "مدينة مصر للإسكان والتعمير",
       "sector": "عقارات",
-      "close": 6.03,
-      "change_pct": -2.58,
-      "date": "2026-12-14",
+      "close": 5.92,
+      "change_pct": -3.27,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 38.3,
-        "macd": -0.15,
-        "macd_signal": -0.13,
-        "macd_hist": -0.02,
-        "sma_20": 6.41,
-        "sma_50": 6.75,
-        "sma_200": 6.85,
-        "ema_12": 6.34,
-        "ema_26": 6.5,
-        "bb_upper": 6.82,
-        "bb_lower": 6.01,
-        "bb_width": 0.13,
-        "stoch_k": 13.48,
-        "stoch_d": 11.37,
-        "volume_ratio": 1.35,
-        "obv": 1765383578.0,
-        "obv_sma_20": 1779534432.75,
-        "roc_10": -10.53,
-        "atr": 0.18,
-        "adx": 20.88,
-        "williams_r": -86.52,
-        "mfi": 40.05,
-        "cmf": -0.2
+        "rsi": 35.17,
+        "macd": -0.18,
+        "macd_signal": -0.14,
+        "macd_hist": -0.04,
+        "sma_20": 6.35,
+        "sma_50": 6.69,
+        "sma_200": 6.86,
+        "ema_12": 6.25,
+        "ema_26": 6.43,
+        "bb_upper": 6.81,
+        "bb_lower": 5.9,
+        "bb_width": 0.14,
+        "stoch_k": 1.12,
+        "stoch_d": 12.73,
+        "volume_ratio": 0.83,
+        "obv": 1766774891.0,
+        "obv_sma_20": 1777719148.7,
+        "roc_10": -11.64,
+        "atr": 0.19,
+        "adx": 23.16,
+        "williams_r": -98.88,
+        "mfi": 41.95,
+        "cmf": -0.15
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 4.08
-        },
-        {
-          "date": "2025-06-18",
-          "close": 4.04
-        },
         {
           "date": "2025-06-19",
           "close": 3.96
@@ -18549,26 +18539,33 @@
         {
           "date": "2026-12-14",
           "close": 6.03
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6.12
+        },
+        {
+          "date": "2026-12-16",
+          "close": 5.92
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.436,
-        "score": 0.232,
-        "prob_buy": 0.436,
-        "prob_hold": 0.359,
-        "prob_sell": 0.204,
+        "confidence": 0.461,
+        "score": 0.284,
+        "prob_buy": 0.461,
+        "prob_hold": 0.362,
+        "prob_sell": 0.177,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.20 (ضغط بيعي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 6.03,
-          "stop_loss": 5.76,
-          "take_profit": 6.18,
-          "atr_pct": 2.97,
+          "entry": 5.92,
+          "stop_loss": 5.64,
+          "take_profit": 6.07,
+          "atr_pct": 3.13,
           "level": "medium"
         },
         "source": "ml",
@@ -18581,22 +18578,21 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.716,
-        "score": 0.682,
-        "prob_buy": 0.716,
-        "prob_hold": 0.249,
-        "prob_sell": 0.034,
+        "confidence": 0.734,
+        "score": 0.702,
+        "prob_buy": 0.734,
+        "prob_hold": 0.233,
+        "prob_sell": 0.033,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.20 (ضغط بيعي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 6.03,
-          "stop_loss": 5.76,
-          "take_profit": 6.63,
-          "atr_pct": 2.97,
+          "entry": 5.92,
+          "stop_loss": 5.64,
+          "take_profit": 6.51,
+          "atr_pct": 3.13,
           "level": "medium"
         },
         "source": "ml",
@@ -18612,43 +18608,35 @@
       "symbol": "HELI.CA",
       "name": "مصر الجديدة للإسكان (هليوبوليس)",
       "sector": "عقارات",
-      "close": 6.1,
-      "change_pct": -3.33,
-      "date": "2026-12-14",
+      "close": 5.93,
+      "change_pct": -3.89,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 42.33,
-        "macd": -0.12,
-        "macd_signal": -0.11,
-        "macd_hist": -0.01,
-        "sma_20": 6.44,
-        "sma_50": 6.69,
-        "sma_200": 6.61,
-        "ema_12": 6.4,
-        "ema_26": 6.52,
-        "bb_upper": 6.8,
-        "bb_lower": 6.09,
-        "bb_width": 0.11,
-        "stoch_k": 19.54,
-        "stoch_d": 26.83,
-        "volume_ratio": 1.45,
-        "obv": 1996588580.0,
-        "obv_sma_20": 2006766801.35,
-        "roc_10": -9.36,
-        "atr": 0.21,
-        "adx": 21.34,
-        "williams_r": -80.46,
-        "mfi": 38.58,
-        "cmf": -0.26
+        "rsi": 39.43,
+        "macd": -0.15,
+        "macd_signal": -0.12,
+        "macd_hist": -0.03,
+        "sma_20": 6.38,
+        "sma_50": 6.63,
+        "sma_200": 6.63,
+        "ema_12": 6.3,
+        "ema_26": 6.45,
+        "bb_upper": 6.78,
+        "bb_lower": 5.98,
+        "bb_width": 0.13,
+        "stoch_k": 8.42,
+        "stoch_d": 20.55,
+        "volume_ratio": 0.54,
+        "obv": 1998251094.0,
+        "obv_sma_20": 2005635737.65,
+        "roc_10": -10.15,
+        "atr": 0.23,
+        "adx": 23.12,
+        "williams_r": -91.58,
+        "mfi": 38.47,
+        "cmf": -0.17
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 8.54
-        },
-        {
-          "date": "2025-06-18",
-          "close": 8.52
-        },
         {
           "date": "2025-06-19",
           "close": 8.41
@@ -20100,26 +20088,34 @@
         {
           "date": "2026-12-14",
           "close": 6.1
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6.17
+        },
+        {
+          "date": "2026-12-16",
+          "close": 5.93
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.391,
-        "score": 0.165,
-        "prob_buy": 0.391,
-        "prob_hold": 0.382,
-        "prob_sell": 0.226,
+        "confidence": 0.446,
+        "score": 0.256,
+        "prob_buy": 0.446,
+        "prob_hold": 0.363,
+        "prob_sell": 0.191,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.26 (ضغط بيعي قوي)"
+          "CMF عند -0.17 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 6.1,
-          "stop_loss": 5.78,
-          "take_profit": 6.25,
-          "atr_pct": 3.44,
+          "entry": 5.93,
+          "stop_loss": 5.59,
+          "take_profit": 6.08,
+          "atr_pct": 3.82,
           "level": "medium"
         },
         "source": "ml",
@@ -20132,22 +20128,22 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.658,
-        "score": 0.533,
-        "prob_buy": 0.658,
-        "prob_hold": 0.217,
-        "prob_sell": 0.125,
+        "confidence": 0.685,
+        "score": 0.569,
+        "prob_buy": 0.685,
+        "prob_hold": 0.198,
+        "prob_sell": 0.116,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
+          "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.26 (ضغط بيعي قوي)"
+          "CMF عند -0.17 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 6.1,
-          "stop_loss": 5.78,
-          "take_profit": 6.71,
-          "atr_pct": 3.44,
+          "entry": 5.93,
+          "stop_loss": 5.59,
+          "take_profit": 6.52,
+          "atr_pct": 3.82,
           "level": "medium"
         },
         "source": "ml",
@@ -20163,43 +20159,35 @@
       "symbol": "EMFD.CA",
       "name": "إعمار مصر للتنمية",
       "sector": "عقارات",
-      "close": 12.36,
-      "change_pct": 0.65,
-      "date": "2026-12-14",
+      "close": 12.0,
+      "change_pct": -0.08,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 53.92,
-        "macd": 0.02,
-        "macd_signal": 0.06,
-        "macd_hist": -0.04,
-        "sma_20": 12.5,
-        "sma_50": 12.31,
-        "sma_200": 11.51,
-        "ema_12": 12.5,
-        "ema_26": 12.47,
-        "bb_upper": 13.14,
-        "bb_lower": 11.85,
-        "bb_width": 0.1,
-        "stoch_k": 38.66,
-        "stoch_d": 36.92,
-        "volume_ratio": 0.54,
-        "obv": 1790739318.0,
-        "obv_sma_20": 1784544762.85,
-        "roc_10": -1.9,
-        "atr": 0.34,
-        "adx": 14.45,
-        "williams_r": -61.34,
-        "mfi": 68.91,
-        "cmf": 0.07
+        "rsi": 43.78,
+        "macd": -0.05,
+        "macd_signal": 0.03,
+        "macd_hist": -0.08,
+        "sma_20": 12.43,
+        "sma_50": 12.27,
+        "sma_200": 11.53,
+        "ema_12": 12.36,
+        "ema_26": 12.41,
+        "bb_upper": 13.13,
+        "bb_lower": 11.74,
+        "bb_width": 0.11,
+        "stoch_k": 12.8,
+        "stoch_d": 21.69,
+        "volume_ratio": 0.48,
+        "obv": 1775622977.0,
+        "obv_sma_20": 1773479216.3,
+        "roc_10": -6.25,
+        "atr": 0.35,
+        "adx": 15.52,
+        "williams_r": -87.2,
+        "mfi": 65.72,
+        "cmf": 0.11
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 8.99
-        },
-        {
-          "date": "2025-06-18",
-          "close": 8.93
-        },
         {
           "date": "2025-06-19",
           "close": 8.88
@@ -21651,25 +21639,34 @@
         {
           "date": "2026-12-14",
           "close": 12.36
+        },
+        {
+          "date": "2026-12-15",
+          "close": 12.01
+        },
+        {
+          "date": "2026-12-16",
+          "close": 12.0
         }
       ],
       "short_term": {
-        "signal": "hold",
-        "confidence": 0.337,
-        "score": 0.001,
-        "prob_buy": 0.332,
-        "prob_hold": 0.337,
-        "prob_sell": 0.331,
+        "signal": "buy",
+        "confidence": 0.369,
+        "score": 0.067,
+        "prob_buy": 0.369,
+        "prob_hold": 0.329,
+        "prob_sell": 0.302,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
-          "ADX عند 14 (السوق يتأرجح — لا اتجاه واضح)"
+          "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
+          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 12.36,
-          "stop_loss": null,
-          "take_profit": null,
-          "atr_pct": 2.75,
+          "entry": 12.0,
+          "stop_loss": 11.48,
+          "take_profit": 12.3,
+          "atr_pct": 2.91,
           "level": "medium"
         },
         "source": "ml",
@@ -21682,21 +21679,22 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.456,
-        "score": 0.25,
-        "prob_buy": 0.456,
-        "prob_hold": 0.338,
-        "prob_sell": 0.206,
+        "confidence": 0.57,
+        "score": 0.415,
+        "prob_buy": 0.57,
+        "prob_hold": 0.275,
+        "prob_sell": 0.155,
         "reasons": [
           "MACD سلبي (زخم هابط)",
-          "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
-          "ADX عند 14 (السوق يتأرجح — لا اتجاه واضح)"
+          "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
+          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 12.36,
-          "stop_loss": 11.85,
-          "take_profit": 13.6,
-          "atr_pct": 2.75,
+          "entry": 12.0,
+          "stop_loss": 11.48,
+          "take_profit": 13.2,
+          "atr_pct": 2.91,
           "level": "medium"
         },
         "source": "ml",
@@ -21712,43 +21710,35 @@
       "symbol": "ETEL.CA",
       "name": "المصرية للاتصالات (تليكوم مصر)",
       "sector": "اتصالات",
-      "close": 136.0,
-      "change_pct": 2.53,
-      "date": "2026-12-14",
+      "close": 137.5,
+      "change_pct": 0.44,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 42.22,
-        "macd": 0.1,
-        "macd_signal": 0.19,
-        "macd_hist": -0.09,
-        "sma_20": 135.94,
-        "sma_50": 135.56,
-        "sma_200": 109.63,
-        "ema_12": 134.55,
-        "ema_26": 134.44,
-        "bb_upper": 143.33,
-        "bb_lower": 128.56,
-        "bb_width": 0.11,
-        "stoch_k": 56.9,
-        "stoch_d": 42.75,
-        "volume_ratio": 0.71,
-        "obv": 177395982.0,
-        "obv_sma_20": 189670573.3,
-        "roc_10": 1.49,
+        "rsi": 52.8,
+        "macd": 0.47,
+        "macd_signal": 0.26,
+        "macd_hist": 0.21,
+        "sma_20": 135.46,
+        "sma_50": 135.02,
+        "sma_200": 110.04,
+        "ema_12": 135.31,
+        "ema_26": 134.84,
+        "bb_upper": 141.67,
+        "bb_lower": 129.24,
+        "bb_width": 0.09,
+        "stoch_k": 77.42,
+        "stoch_d": 68.71,
+        "volume_ratio": 0.66,
+        "obv": 180808900.0,
+        "obv_sma_20": 186168269.05,
+        "roc_10": 3.78,
         "atr": 3.86,
-        "adx": 13.17,
-        "williams_r": -43.1,
-        "mfi": 17.23,
-        "cmf": -0.31
+        "adx": 12.95,
+        "williams_r": -22.58,
+        "mfi": 23.94,
+        "cmf": -0.28
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 35.32
-        },
-        {
-          "date": "2025-06-18",
-          "close": 35.47
-        },
         {
           "date": "2025-06-19",
           "close": 35.44
@@ -23200,27 +23190,34 @@
         {
           "date": "2026-12-14",
           "close": 136.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 136.9
+        },
+        {
+          "date": "2026-12-16",
+          "close": 137.5
         }
       ],
       "short_term": {
         "signal": "sell",
-        "confidence": 0.406,
-        "score": -0.118,
-        "prob_buy": 0.288,
-        "prob_hold": 0.306,
-        "prob_sell": 0.406,
+        "confidence": 0.433,
+        "score": -0.171,
+        "prob_buy": 0.262,
+        "prob_hold": 0.305,
+        "prob_sell": 0.433,
         "reasons": [
-          "MFI عند 17 (تدفق بيعي قوي — ضغط شراء محتمل)",
-          "MACD سلبي (زخم هابط)",
+          "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
           "ADX عند 13 (السوق يتأرجح — لا اتجاه واضح)",
-          "CMF عند -0.31 (ضغط بيعي قوي)"
+          "CMF عند -0.28 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 136.0,
-          "stop_loss": 141.79,
-          "take_profit": 132.6,
-          "atr_pct": 2.84,
+          "entry": 137.5,
+          "stop_loss": 143.29,
+          "take_profit": 134.06,
+          "atr_pct": 2.81,
           "level": "medium"
         },
         "source": "ml",
@@ -23232,24 +23229,23 @@
         }
       },
       "long_term": {
-        "signal": "sell",
-        "confidence": 0.509,
-        "score": -0.318,
-        "prob_buy": 0.191,
-        "prob_hold": 0.3,
-        "prob_sell": 0.509,
+        "signal": "hold",
+        "confidence": 0.415,
+        "score": -0.149,
+        "prob_buy": 0.218,
+        "prob_hold": 0.415,
+        "prob_sell": 0.367,
         "reasons": [
-          "MFI عند 17 (تدفق بيعي قوي — ضغط شراء محتمل)",
-          "MACD سلبي (زخم هابط)",
+          "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
           "ADX عند 13 (السوق يتأرجح — لا اتجاه واضح)",
-          "CMF عند -0.31 (ضغط بيعي قوي)"
+          "CMF عند -0.28 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 136.0,
-          "stop_loss": 141.79,
-          "take_profit": 122.4,
-          "atr_pct": 2.84,
+          "entry": 137.5,
+          "stop_loss": null,
+          "take_profit": null,
+          "atr_pct": 2.81,
           "level": "medium"
         },
         "source": "ml",
@@ -23265,43 +23261,35 @@
       "symbol": "EFIH.CA",
       "name": "إي فاينانس للاستثمارات الرقمية",
       "sector": "تكنولوجيا مالية",
-      "close": 23.59,
-      "change_pct": 2.12,
-      "date": "2026-12-14",
+      "close": 23.45,
+      "change_pct": -1.88,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 31.11,
-        "macd": -0.12,
-        "macd_signal": 0.04,
-        "macd_hist": -0.15,
-        "sma_20": 24.33,
-        "sma_50": 23.87,
-        "sma_200": 22.22,
-        "ema_12": 23.88,
-        "ema_26": 24.0,
-        "bb_upper": 25.67,
-        "bb_lower": 22.98,
+        "rsi": 37.34,
+        "macd": -0.13,
+        "macd_signal": -0.02,
+        "macd_hist": -0.11,
+        "sma_20": 24.2,
+        "sma_50": 23.85,
+        "sma_200": 22.23,
+        "ema_12": 23.82,
+        "ema_26": 23.95,
+        "bb_upper": 25.53,
+        "bb_lower": 22.87,
         "bb_width": 0.11,
-        "stoch_k": 25.55,
-        "stoch_d": 24.7,
-        "volume_ratio": 0.42,
-        "obv": 390670801.0,
-        "obv_sma_20": 394417273.15,
-        "roc_10": -4.88,
-        "atr": 0.64,
-        "adx": 16.32,
-        "williams_r": -74.45,
-        "mfi": 21.12,
-        "cmf": -0.19
+        "stoch_k": 20.09,
+        "stoch_d": 28.76,
+        "volume_ratio": 0.69,
+        "obv": 387935696.0,
+        "obv_sma_20": 391643134.3,
+        "roc_10": -1.88,
+        "atr": 0.68,
+        "adx": 17.01,
+        "williams_r": -79.91,
+        "mfi": 24.3,
+        "cmf": -0.24
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 10.79
-        },
-        {
-          "date": "2025-06-18",
-          "close": 10.92
-        },
         {
           "date": "2025-06-19",
           "close": 10.92
@@ -24753,26 +24741,34 @@
         {
           "date": "2026-12-14",
           "close": 23.59
+        },
+        {
+          "date": "2026-12-15",
+          "close": 23.9
+        },
+        {
+          "date": "2026-12-16",
+          "close": 23.45
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.435,
-        "score": 0.155,
-        "prob_buy": 0.36,
-        "prob_hold": 0.435,
-        "prob_sell": 0.205,
+        "confidence": 0.439,
+        "score": 0.118,
+        "prob_buy": 0.34,
+        "prob_hold": 0.439,
+        "prob_sell": 0.222,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
-          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
-          "CMF عند -0.19 (ضغط بيعي قوي)"
+          "ADX عند 17 (السوق يتأرجح — لا اتجاه واضح)",
+          "CMF عند -0.24 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 23.59,
+          "entry": 23.45,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 2.72,
+          "atr_pct": 2.89,
           "level": "medium"
         },
         "source": "ml",
@@ -24785,22 +24781,22 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.554,
-        "score": -0.072,
-        "prob_buy": 0.187,
-        "prob_hold": 0.554,
-        "prob_sell": 0.259,
+        "confidence": 0.465,
+        "score": -0.128,
+        "prob_buy": 0.204,
+        "prob_hold": 0.465,
+        "prob_sell": 0.332,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
-          "ADX عند 16 (السوق يتأرجح — لا اتجاه واضح)",
-          "CMF عند -0.19 (ضغط بيعي قوي)"
+          "ADX عند 17 (السوق يتأرجح — لا اتجاه واضح)",
+          "CMF عند -0.24 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 23.59,
+          "entry": 23.45,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 2.72,
+          "atr_pct": 2.89,
           "level": "medium"
         },
         "source": "ml",
@@ -26307,12 +26303,12 @@
         }
       ],
       "short_term": {
-        "signal": "hold",
-        "confidence": 0.367,
-        "score": -0.085,
-        "prob_buy": 0.274,
-        "prob_hold": 0.367,
-        "prob_sell": 0.359,
+        "signal": "sell",
+        "confidence": 0.42,
+        "score": -0.161,
+        "prob_buy": 0.259,
+        "prob_hold": 0.321,
+        "prob_sell": 0.42,
         "reasons": [
           "MFI عند 99 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD سلبي (زخم هابط)",
@@ -26322,8 +26318,8 @@
         ],
         "risk": {
           "entry": 133.9,
-          "stop_loss": null,
-          "take_profit": null,
+          "stop_loss": 137.84,
+          "take_profit": 130.55,
           "atr_pct": 1.96,
           "level": "low"
         },
@@ -26337,11 +26333,11 @@
       },
       "long_term": {
         "signal": "sell",
-        "confidence": 0.454,
-        "score": -0.168,
-        "prob_buy": 0.286,
-        "prob_hold": 0.259,
-        "prob_sell": 0.454,
+        "confidence": 0.415,
+        "score": -0.177,
+        "prob_buy": 0.238,
+        "prob_hold": 0.347,
+        "prob_sell": 0.415,
         "reasons": [
           "MFI عند 99 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD سلبي (زخم هابط)",
@@ -26369,9 +26365,9 @@
       "symbol": "ABUK.CA",
       "name": "أبو قير للأسمدة",
       "sector": "صناعات",
-      "close": 68.0,
-      "change_pct": -0.73,
-      "date": "2026-12-14",
+      "close": 68.01,
+      "change_pct": 1.21,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 35.5,
         "macd": -3.18,
@@ -26388,8 +26384,8 @@
         "stoch_k": 9.22,
         "stoch_d": 10.29,
         "volume_ratio": 0.2,
-        "obv": 156975641.0,
-        "obv_sma_20": 158243382.1,
+        "obv": 155112291.0,
+        "obv_sma_20": 156380032.1,
         "roc_10": -2.48,
         "atr": 2.44,
         "adx": 23.63,
@@ -26398,14 +26394,6 @@
         "cmf": -0.28
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 39.89
-        },
-        {
-          "date": "2025-06-18",
-          "close": 39.97
-        },
         {
           "date": "2025-06-19",
           "close": 39.73
@@ -27857,15 +27845,51 @@
         {
           "date": "2026-12-14",
           "close": 68.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 67.2
+        },
+        {
+          "date": "2026-12-16",
+          "close": 68.01
         }
       ],
       "short_term": {
+        "signal": "buy",
+        "confidence": 0.419,
+        "score": 0.175,
+        "prob_buy": 0.419,
+        "prob_hold": 0.338,
+        "prob_sell": 0.243,
+        "reasons": [
+          "MACD سلبي (زخم هابط)",
+          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
+          "CMF عند -0.28 (ضغط بيعي قوي)"
+        ],
+        "risk": {
+          "entry": 74.41,
+          "stop_loss": 70.75,
+          "take_profit": 76.27,
+          "atr_pct": 3.28,
+          "level": "medium"
+        },
+        "source": "ml",
+        "news": {
+          "score": 0.0,
+          "label": "محايدة",
+          "source": "macro",
+          "n_articles": 0
+        }
+      },
+      "long_term": {
         "signal": "hold",
-        "confidence": 0.384,
-        "score": 0.098,
-        "prob_buy": 0.357,
-        "prob_hold": 0.384,
-        "prob_sell": 0.259,
+        "confidence": 0.521,
+        "score": 0.367,
+        "prob_buy": 0.423,
+        "prob_hold": 0.521,
+        "prob_sell": 0.056,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -27886,43 +27910,15 @@
           "source": "macro",
           "n_articles": 0
         }
-      },
-      "long_term": {
-        "signal": "buy",
-        "confidence": 0.493,
-        "score": 0.451,
-        "prob_buy": 0.493,
-        "prob_hold": 0.465,
-        "prob_sell": 0.042,
-        "reasons": [
-          "MACD سلبي (زخم هابط)",
-          "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.28 (ضغط بيعي قوي)"
-        ],
-        "risk": {
-          "entry": 74.41,
-          "stop_loss": 70.75,
-          "take_profit": 81.85,
-          "atr_pct": 3.28,
-          "level": "medium"
-        },
-        "source": "ml",
-        "news": {
-          "score": 0.0,
-          "label": "محايدة",
-          "source": "macro",
-          "n_articles": 0
-        }
       }
     },
     {
       "symbol": "MFPC.CA",
       "name": "موبكو لإنتاج الأسمدة",
       "sector": "صناعات",
-      "close": 36.16,
-      "change_pct": -2.01,
-      "date": "2026-12-14",
+      "close": 35.0,
+      "change_pct": -0.6,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 29.57,
         "macd": -1.96,
@@ -27939,8 +27935,8 @@
         "stoch_k": 9.75,
         "stoch_d": 8.09,
         "volume_ratio": 0.37,
-        "obv": 118748000.0,
-        "obv_sma_20": 122751573.55,
+        "obv": 118730548.0,
+        "obv_sma_20": 122734121.55,
         "roc_10": -5.18,
         "atr": 1.41,
         "adx": 27.02,
@@ -27949,14 +27945,6 @@
         "cmf": -0.31
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 31.98
-        },
-        {
-          "date": "2025-06-18",
-          "close": 31.36
-        },
         {
           "date": "2025-06-19",
           "close": 31.47
@@ -29408,15 +29396,23 @@
         {
           "date": "2026-12-14",
           "close": 36.16
+        },
+        {
+          "date": "2026-12-15",
+          "close": 35.21
+        },
+        {
+          "date": "2026-12-16",
+          "close": 35.0
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.431,
-        "score": 0.191,
-        "prob_buy": 0.431,
-        "prob_hold": 0.329,
-        "prob_sell": 0.24,
+        "confidence": 0.439,
+        "score": 0.197,
+        "prob_buy": 0.439,
+        "prob_hold": 0.32,
+        "prob_sell": 0.241,
         "reasons": [
           "RSI عند 30 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -29441,11 +29437,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.426,
-        "score": 0.057,
-        "prob_buy": 0.315,
-        "prob_hold": 0.426,
-        "prob_sell": 0.259,
+        "confidence": 0.48,
+        "score": 0.055,
+        "prob_buy": 0.287,
+        "prob_hold": 0.48,
+        "prob_sell": 0.232,
         "reasons": [
           "RSI عند 30 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -29473,9 +29469,9 @@
       "symbol": "SKPC.CA",
       "name": "سيدي كرير للبتروكيماويات",
       "sector": "صناعات",
-      "close": 14.53,
-      "change_pct": -1.42,
-      "date": "2026-12-14",
+      "close": 14.4,
+      "change_pct": -1.03,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 41.08,
         "macd": -0.31,
@@ -29492,8 +29488,8 @@
         "stoch_k": 20.63,
         "stoch_d": 20.98,
         "volume_ratio": 0.45,
-        "obv": 437856812.0,
-        "obv_sma_20": 439487378.25,
+        "obv": 437228152.0,
+        "obv_sma_20": 438858718.25,
         "roc_10": -4.64,
         "atr": 0.4,
         "adx": 19.78,
@@ -29502,14 +29498,6 @@
         "cmf": -0.15
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 18.4
-        },
-        {
-          "date": "2025-06-18",
-          "close": 18.21
-        },
         {
           "date": "2025-06-19",
           "close": 18.03
@@ -30961,15 +30949,23 @@
         {
           "date": "2026-12-14",
           "close": 14.53
+        },
+        {
+          "date": "2026-12-15",
+          "close": 14.55
+        },
+        {
+          "date": "2026-12-16",
+          "close": 14.4
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.447,
-        "score": 0.211,
-        "prob_buy": 0.447,
-        "prob_hold": 0.318,
-        "prob_sell": 0.236,
+        "confidence": 0.399,
+        "score": 0.142,
+        "prob_buy": 0.399,
+        "prob_hold": 0.344,
+        "prob_sell": 0.257,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -30992,11 +30988,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.482,
-        "score": 0.172,
-        "prob_buy": 0.482,
-        "prob_hold": 0.209,
-        "prob_sell": 0.309,
+        "confidence": 0.494,
+        "score": 0.208,
+        "prob_buy": 0.494,
+        "prob_hold": 0.221,
+        "prob_sell": 0.285,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -31022,43 +31018,35 @@
       "symbol": "ORWE.CA",
       "name": "النساجون الشرقيون للسجاد",
       "sector": "سلع استهلاكية",
-      "close": 22.34,
-      "change_pct": -3.54,
-      "date": "2026-12-14",
+      "close": 22.3,
+      "change_pct": -0.04,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 19.27,
-        "macd": -0.61,
-        "macd_signal": -0.48,
-        "macd_hist": -0.13,
-        "sma_20": 24.11,
-        "sma_50": 25.03,
+        "rsi": 23.27,
+        "macd": -0.7,
+        "macd_signal": -0.55,
+        "macd_hist": -0.15,
+        "sma_20": 23.81,
+        "sma_50": 24.82,
         "sma_200": 23.77,
-        "ema_12": 23.57,
-        "ema_26": 24.17,
-        "bb_upper": 25.68,
-        "bb_lower": 22.54,
-        "bb_width": 0.13,
-        "stoch_k": 1.66,
-        "stoch_d": 9.06,
-        "volume_ratio": 1.78,
-        "obv": 230033376.0,
-        "obv_sma_20": 231846902.3,
-        "roc_10": -9.04,
-        "atr": 0.72,
-        "adx": 21.48,
-        "williams_r": -98.34,
-        "mfi": 36.5,
-        "cmf": -0.41
+        "ema_12": 23.21,
+        "ema_26": 23.91,
+        "bb_upper": 25.5,
+        "bb_lower": 22.12,
+        "bb_width": 0.14,
+        "stoch_k": 2.91,
+        "stoch_d": 2.6,
+        "volume_ratio": 0.57,
+        "obv": 225755176.0,
+        "obv_sma_20": 228014591.85,
+        "roc_10": -8.38,
+        "atr": 0.65,
+        "adx": 20.31,
+        "williams_r": -97.09,
+        "mfi": 36.81,
+        "cmf": -0.46
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 19.79
-        },
-        {
-          "date": "2025-06-18",
-          "close": 20.57
-        },
         {
           "date": "2025-06-19",
           "close": 19.64
@@ -32510,28 +32498,35 @@
         {
           "date": "2026-12-14",
           "close": 22.34
+        },
+        {
+          "date": "2026-12-15",
+          "close": 22.31
+        },
+        {
+          "date": "2026-12-16",
+          "close": 22.3
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.456,
-        "score": 0.299,
-        "prob_buy": 0.456,
-        "prob_hold": 0.387,
-        "prob_sell": 0.157,
+        "confidence": 0.453,
+        "score": 0.303,
+        "prob_buy": 0.453,
+        "prob_hold": 0.397,
+        "prob_sell": 0.15,
         "reasons": [
-          "RSI عند 19 (تشبّع بيعي — فرصة شراء محتملة)",
+          "RSI عند 23 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.41 (ضغط بيعي قوي)",
-          "حجم تداول مرتفع (1.8× المتوسط)"
+          "CMF عند -0.46 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 22.34,
-          "stop_loss": 21.25,
-          "take_profit": 22.9,
-          "atr_pct": 3.24,
+          "entry": 22.3,
+          "stop_loss": 21.32,
+          "take_profit": 22.86,
+          "atr_pct": 2.92,
           "level": "medium"
         },
         "source": "ml",
@@ -32544,24 +32539,23 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.475,
-        "score": -0.028,
-        "prob_buy": 0.249,
-        "prob_hold": 0.475,
-        "prob_sell": 0.276,
+        "confidence": 0.529,
+        "score": -0.014,
+        "prob_buy": 0.228,
+        "prob_hold": 0.529,
+        "prob_sell": 0.243,
         "reasons": [
-          "RSI عند 19 (تشبّع بيعي — فرصة شراء محتملة)",
+          "RSI عند 23 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.41 (ضغط بيعي قوي)",
-          "حجم تداول مرتفع (1.8× المتوسط)"
+          "CMF عند -0.46 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 22.34,
+          "entry": 22.3,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 3.24,
+          "atr_pct": 2.92,
           "level": "medium"
         },
         "source": "ml",
@@ -32577,9 +32571,9 @@
       "symbol": "EFID.CA",
       "name": "إيديتا للصناعات الغذائية",
       "sector": "سلع استهلاكية",
-      "close": 21.2,
-      "change_pct": 0.81,
-      "date": "2026-12-14",
+      "close": 20.9,
+      "change_pct": -2.29,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 66.71,
         "macd": 0.17,
@@ -32596,8 +32590,8 @@
         "stoch_k": 73.09,
         "stoch_d": 76.14,
         "volume_ratio": 0.58,
-        "obv": 184254381.0,
-        "obv_sma_20": 176556561.65,
+        "obv": 183936664.0,
+        "obv_sma_20": 176238844.65,
         "roc_10": 4.62,
         "atr": 0.91,
         "adx": 26.77,
@@ -32606,14 +32600,6 @@
         "cmf": 0.23
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 12.59
-        },
-        {
-          "date": "2025-06-18",
-          "close": 12.54
-        },
         {
           "date": "2025-06-19",
           "close": 12.74
@@ -34065,15 +34051,23 @@
         {
           "date": "2026-12-14",
           "close": 21.2
+        },
+        {
+          "date": "2026-12-15",
+          "close": 21.39
+        },
+        {
+          "date": "2026-12-16",
+          "close": 20.9
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.385,
-        "score": -0.018,
-        "prob_buy": 0.299,
-        "prob_hold": 0.385,
-        "prob_sell": 0.316,
+        "confidence": 0.41,
+        "score": -0.022,
+        "prob_buy": 0.284,
+        "prob_hold": 0.41,
+        "prob_sell": 0.306,
         "reasons": [
           "MFI عند 88 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD إيجابي (زخم صاعد)",
@@ -34097,11 +34091,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.41,
-        "score": 0.117,
-        "prob_buy": 0.354,
-        "prob_hold": 0.41,
-        "prob_sell": 0.236,
+        "confidence": 0.427,
+        "score": 0.089,
+        "prob_buy": 0.331,
+        "prob_hold": 0.427,
+        "prob_sell": 0.242,
         "reasons": [
           "MFI عند 88 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD إيجابي (زخم صاعد)",
@@ -34128,9 +34122,9 @@
       "symbol": "ISPH.CA",
       "name": "ابن سينا فارما",
       "sector": "رعاية صحية",
-      "close": 9.15,
-      "change_pct": -4.59,
-      "date": "2026-12-14",
+      "close": 9.1,
+      "change_pct": -3.19,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 69.43,
         "macd": -0.14,
@@ -34147,8 +34141,8 @@
         "stoch_k": 67.65,
         "stoch_d": 68.63,
         "volume_ratio": 0.32,
-        "obv": 1555583388.0,
-        "obv_sma_20": 1544817199.3,
+        "obv": 1546659880.0,
+        "obv_sma_20": 1535893691.3,
         "roc_10": -1.83,
         "atr": 0.4,
         "adx": 31.75,
@@ -34157,14 +34151,6 @@
         "cmf": 0.04
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 8.21
-        },
-        {
-          "date": "2025-06-18",
-          "close": 8.21
-        },
         {
           "date": "2025-06-19",
           "close": 8.1
@@ -35616,15 +35602,23 @@
         {
           "date": "2026-12-14",
           "close": 9.15
+        },
+        {
+          "date": "2026-12-15",
+          "close": 9.4
+        },
+        {
+          "date": "2026-12-16",
+          "close": 9.1
         }
       ],
       "short_term": {
-        "signal": "hold",
-        "confidence": 0.374,
-        "score": 0.119,
-        "prob_buy": 0.373,
-        "prob_hold": 0.374,
-        "prob_sell": 0.254,
+        "signal": "buy",
+        "confidence": 0.405,
+        "score": 0.197,
+        "prob_buy": 0.405,
+        "prob_hold": 0.388,
+        "prob_sell": 0.207,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -35632,8 +35626,8 @@
         ],
         "risk": {
           "entry": 10.17,
-          "stop_loss": null,
-          "take_profit": null,
+          "stop_loss": 9.56,
+          "take_profit": 10.42,
           "atr_pct": 3.98,
           "level": "medium"
         },
@@ -35647,10 +35641,10 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.5,
-        "score": 0.289,
-        "prob_buy": 0.5,
-        "prob_hold": 0.289,
+        "confidence": 0.431,
+        "score": 0.22,
+        "prob_buy": 0.431,
+        "prob_hold": 0.358,
         "prob_sell": 0.211,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
@@ -35677,9 +35671,9 @@
       "symbol": "CLHO.CA",
       "name": "مستشفى كليوباترا",
       "sector": "رعاية صحية",
-      "close": 12.21,
-      "change_pct": -4.83,
-      "date": "2026-12-14",
+      "close": 12.17,
+      "change_pct": -2.01,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 66.67,
         "macd": -0.1,
@@ -35696,8 +35690,8 @@
         "stoch_k": 55.07,
         "stoch_d": 51.84,
         "volume_ratio": 0.78,
-        "obv": 288554267.0,
-        "obv_sma_20": 279853079.2,
+        "obv": 288726971.0,
+        "obv_sma_20": 280025783.2,
         "roc_10": 2.24,
         "atr": 0.57,
         "adx": 27.46,
@@ -35706,14 +35700,6 @@
         "cmf": 0.05
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 7.5
-        },
-        {
-          "date": "2025-06-18",
-          "close": 7.7
-        },
         {
           "date": "2025-06-19",
           "close": 8.0
@@ -37165,15 +37151,23 @@
         {
           "date": "2026-12-14",
           "close": 12.21
+        },
+        {
+          "date": "2026-12-15",
+          "close": 12.42
+        },
+        {
+          "date": "2026-12-16",
+          "close": 12.17
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.401,
-        "score": 0.168,
-        "prob_buy": 0.401,
+        "confidence": 0.417,
+        "score": 0.2,
+        "prob_buy": 0.417,
         "prob_hold": 0.367,
-        "prob_sell": 0.233,
+        "prob_sell": 0.216,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -37195,11 +37189,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.729,
-        "score": 0.657,
-        "prob_buy": 0.729,
-        "prob_hold": 0.199,
-        "prob_sell": 0.072,
+        "confidence": 0.753,
+        "score": 0.71,
+        "prob_buy": 0.753,
+        "prob_hold": 0.204,
+        "prob_sell": 0.043,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -37224,9 +37218,9 @@
       "symbol": "POUL.CA",
       "name": "القاهرة للدواجن",
       "sector": "سلع استهلاكية",
-      "close": 6.16,
-      "change_pct": -5.67,
-      "date": "2026-12-14",
+      "close": 6.04,
+      "change_pct": -1.63,
+      "date": "2026-12-16",
       "indicators": {
         "rsi": 16.98,
         "macd": -2.02,
@@ -37243,8 +37237,8 @@
         "stoch_k": 2.65,
         "stoch_d": 1.89,
         "volume_ratio": 0.87,
-        "obv": 317968188.0,
-        "obv_sma_20": 357639582.85,
+        "obv": 314270882.0,
+        "obv_sma_20": 353942276.85,
         "roc_10": -29.0,
         "atr": 0.43,
         "adx": 56.07,
@@ -37253,14 +37247,6 @@
         "cmf": -0.36
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 17.86
-        },
-        {
-          "date": "2025-06-18",
-          "close": 17.63
-        },
         {
           "date": "2025-06-19",
           "close": 17.04
@@ -38712,15 +38698,23 @@
         {
           "date": "2026-12-14",
           "close": 6.16
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6.14
+        },
+        {
+          "date": "2026-12-16",
+          "close": 6.04
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.481,
-        "score": 0.27,
-        "prob_buy": 0.481,
-        "prob_hold": 0.307,
-        "prob_sell": 0.212,
+        "confidence": 0.505,
+        "score": 0.288,
+        "prob_buy": 0.505,
+        "prob_hold": 0.279,
+        "prob_sell": 0.217,
         "reasons": [
           "RSI عند 17 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD إيجابي (زخم صاعد)",
@@ -38746,11 +38740,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.596,
-        "score": 0.494,
-        "prob_buy": 0.596,
-        "prob_hold": 0.301,
-        "prob_sell": 0.102,
+        "confidence": 0.631,
+        "score": 0.517,
+        "prob_buy": 0.631,
+        "prob_hold": 0.256,
+        "prob_sell": 0.114,
         "reasons": [
           "RSI عند 17 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD إيجابي (زخم صاعد)",
@@ -38779,43 +38773,35 @@
       "symbol": "AMER.CA",
       "name": "أمريك جروب للضيافة والسياحة",
       "sector": "سياحة",
-      "close": 3.45,
-      "change_pct": -6.25,
-      "date": "2026-12-14",
+      "close": 3.53,
+      "change_pct": -3.81,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 44.03,
+        "rsi": 52.27,
         "macd": -0.15,
         "macd_signal": -0.14,
         "macd_hist": -0.01,
-        "sma_20": 3.81,
-        "sma_50": 4.17,
-        "sma_200": 3.58,
-        "ema_12": 3.78,
-        "ema_26": 3.93,
-        "bb_upper": 4.28,
+        "sma_20": 3.76,
+        "sma_50": 4.13,
+        "sma_200": 3.59,
+        "ema_12": 3.73,
+        "ema_26": 3.88,
+        "bb_upper": 4.17,
         "bb_lower": 3.35,
-        "bb_width": 0.24,
-        "stoch_k": 8.99,
-        "stoch_d": 30.34,
-        "volume_ratio": 1.35,
-        "obv": 4161015516.0,
-        "obv_sma_20": 4129724098.6,
-        "roc_10": -7.51,
+        "bb_width": 0.22,
+        "stoch_k": 17.05,
+        "stoch_d": 19.91,
+        "volume_ratio": 0.48,
+        "obv": 4167813562.0,
+        "obv_sma_20": 4134385899.1,
+        "roc_10": -13.27,
         "atr": 0.21,
-        "adx": 20.99,
-        "williams_r": -91.01,
-        "mfi": 60.95,
-        "cmf": -0.15
+        "adx": 22.26,
+        "williams_r": -82.95,
+        "mfi": 69.25,
+        "cmf": -0.13
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 1.22
-        },
-        {
-          "date": "2025-06-18",
-          "close": 1.22
-        },
         {
           "date": "2025-06-19",
           "close": 1.18
@@ -40267,26 +40253,33 @@
         {
           "date": "2026-12-14",
           "close": 3.45
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3.67
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3.53
         }
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.42,
-        "score": 0.182,
-        "prob_buy": 0.42,
-        "prob_hold": 0.342,
-        "prob_sell": 0.238,
+        "confidence": 0.401,
+        "score": 0.166,
+        "prob_buy": 0.401,
+        "prob_hold": 0.364,
+        "prob_sell": 0.235,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.15 (ضغط بيعي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 3.45,
-          "stop_loss": 3.14,
-          "take_profit": 3.54,
-          "atr_pct": 5.98,
+          "entry": 3.53,
+          "stop_loss": 3.21,
+          "take_profit": 3.62,
+          "atr_pct": 5.99,
           "level": "high"
         },
         "source": "ml",
@@ -40299,22 +40292,21 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.566,
-        "score": 0.413,
-        "prob_buy": 0.566,
-        "prob_hold": 0.282,
-        "prob_sell": 0.153,
+        "confidence": 0.597,
+        "score": 0.454,
+        "prob_buy": 0.597,
+        "prob_hold": 0.26,
+        "prob_sell": 0.143,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
-          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.15 (ضغط بيعي قوي)"
+          "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
         ],
         "risk": {
-          "entry": 3.45,
-          "stop_loss": 3.14,
-          "take_profit": 3.8,
-          "atr_pct": 5.98,
+          "entry": 3.53,
+          "stop_loss": 3.21,
+          "take_profit": 3.88,
+          "atr_pct": 5.99,
           "level": "high"
         },
         "source": "ml",
@@ -40330,43 +40322,35 @@
       "symbol": "BTFH.CA",
       "name": "بيلتون المالية القابضة",
       "sector": "خدمات مالية",
-      "close": 2.09,
-      "change_pct": -2.79,
-      "date": "2026-12-14",
+      "close": 2.05,
+      "change_pct": -0.97,
+      "date": "2026-12-16",
       "indicators": {
-        "rsi": 40.54,
+        "rsi": 35.0,
         "macd": -0.07,
         "macd_signal": -0.07,
-        "macd_hist": 0.01,
-        "sma_20": 2.19,
-        "sma_50": 2.38,
-        "sma_200": 2.86,
-        "ema_12": 2.17,
-        "ema_26": 2.24,
-        "bb_upper": 2.31,
-        "bb_lower": 2.07,
-        "bb_width": 0.11,
-        "stoch_k": 10.53,
-        "stoch_d": 27.32,
+        "macd_hist": -0.0,
+        "sma_20": 2.16,
+        "sma_50": 2.35,
+        "sma_200": 2.85,
+        "ema_12": 2.14,
+        "ema_26": 2.22,
+        "bb_upper": 2.27,
+        "bb_lower": 2.06,
+        "bb_width": 0.1,
+        "stoch_k": 12.5,
+        "stoch_d": 14.62,
         "volume_ratio": 0.87,
-        "obv": 4356998960.0,
-        "obv_sma_20": 4398180881.65,
-        "roc_10": -6.28,
+        "obv": 4285157689.0,
+        "obv_sma_20": 4383303106.65,
+        "roc_10": -5.96,
         "atr": 0.06,
-        "adx": 20.92,
-        "williams_r": -89.47,
-        "mfi": 41.15,
-        "cmf": -0.31
+        "adx": 22.3,
+        "williams_r": -87.5,
+        "mfi": 37.86,
+        "cmf": -0.28
       },
       "history": [
-        {
-          "date": "2025-06-17",
-          "close": 3.04
-        },
-        {
-          "date": "2025-06-18",
-          "close": 3.12
-        },
         {
           "date": "2025-06-19",
           "close": 3.04
@@ -41818,26 +41802,34 @@
         {
           "date": "2026-12-14",
           "close": 2.09
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2.07
+        },
+        {
+          "date": "2026-12-16",
+          "close": 2.05
         }
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.404,
-        "score": 0.004,
-        "prob_buy": 0.3,
-        "prob_hold": 0.404,
-        "prob_sell": 0.296,
+        "confidence": 0.412,
+        "score": 0.083,
+        "prob_buy": 0.336,
+        "prob_hold": 0.412,
+        "prob_sell": 0.253,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.31 (ضغط بيعي قوي)"
+          "CMF عند -0.28 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 2.09,
+          "entry": 2.05,
           "stop_loss": null,
           "take_profit": null,
-          "atr_pct": 2.77,
+          "atr_pct": 2.96,
           "level": "medium"
         },
         "source": "ml",
@@ -41850,22 +41842,22 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.87,
-        "score": 0.817,
-        "prob_buy": 0.87,
-        "prob_hold": 0.078,
-        "prob_sell": 0.052,
+        "confidence": 0.852,
+        "score": 0.811,
+        "prob_buy": 0.852,
+        "prob_hold": 0.107,
+        "prob_sell": 0.041,
         "reasons": [
-          "MACD إيجابي (زخم صاعد)",
+          "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
           "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)",
-          "CMF عند -0.31 (ضغط بيعي قوي)"
+          "CMF عند -0.28 (ضغط بيعي قوي)"
         ],
         "risk": {
-          "entry": 2.09,
-          "stop_loss": 2.0,
-          "take_profit": 2.3,
-          "atr_pct": 2.77,
+          "entry": 2.05,
+          "stop_loss": 1.96,
+          "take_profit": 2.25,
+          "atr_pct": 2.96,
           "level": "medium"
         },
         "source": "ml",
@@ -43420,76 +43412,76 @@
   },
   "evaluation": {
     "short_5d": {
-      "accuracy": 0.346,
-      "balanced_accuracy": 0.349,
-      "macro_f1": 0.344,
-      "buy_precision": 0.353,
-      "sell_precision": 0.254,
+      "accuracy": 0.341,
+      "balanced_accuracy": 0.348,
+      "macro_f1": 0.339,
+      "buy_precision": 0.347,
+      "sell_precision": 0.258,
       "confusion": [
         [
-          686,
-          533,
-          580
+          747,
+          537,
+          520
         ],
         [
-          1113,
-          1046,
-          850
+          1173,
+          1008,
+          824
         ],
         [
-          900,
-          763,
-          780
+          971,
+          751,
+          714
         ]
       ],
-      "cum_return": 0.6613,
-      "buy_hold_return": 2.7501,
-      "excess_vs_bh": -2.0887,
-      "sharpe": 0.624,
-      "max_drawdown": -0.3289,
-      "win_rate": 0.52,
-      "n_trades": 562,
+      "cum_return": 0.5994,
+      "buy_hold_return": 2.6798,
+      "excess_vs_bh": -2.0804,
+      "sharpe": 0.793,
+      "max_drawdown": -0.2705,
+      "win_rate": 0.519,
+      "n_trades": 532,
       "n_stocks": 12,
       "n_folds": 187,
-      "n_bars": 7251
+      "n_bars": 7245
     },
     "long_60d": {
-      "accuracy": 0.427,
-      "balanced_accuracy": 0.366,
-      "macro_f1": 0.363,
-      "buy_precision": 0.497,
-      "sell_precision": 0.135,
+      "accuracy": 0.432,
+      "balanced_accuracy": 0.372,
+      "macro_f1": 0.37,
+      "buy_precision": 0.505,
+      "sell_precision": 0.142,
       "confusion": [
         [
-          125,
-          348,
-          256
+          132,
+          354,
+          253
         ],
         [
-          423,
-          1359,
-          803
+          427,
+          1368,
+          788
         ],
         [
-          379,
-          1191,
-          1047
+          368,
+          1174,
+          1061
         ]
       ],
-      "cum_return": 0.7041,
-      "buy_hold_return": 1.3535,
-      "excess_vs_bh": -0.6495,
-      "sharpe": 0.8,
-      "max_drawdown": -0.3514,
-      "win_rate": 0.696,
-      "n_trades": 69,
+      "cum_return": 0.6221,
+      "buy_hold_return": 1.2931,
+      "excess_vs_bh": -0.671,
+      "sharpe": 0.769,
+      "max_drawdown": -0.3504,
+      "win_rate": 0.721,
+      "n_trades": 68,
       "n_stocks": 12,
       "n_folds": 155,
-      "n_bars": 5931
+      "n_bars": 5925
     },
     "test_span": {
-      "start": "2023-12-18",
-      "end": "2026-09-17"
+      "start": "2023-12-20",
+      "end": "2026-09-21"
     },
     "cost_per_trade": 0.004,
     "method": "walk-forward OOS, embargo>=horizon, scaler refit per fold",
