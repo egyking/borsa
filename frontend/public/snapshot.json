@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:37:27.679578+00:00",
+  "generated_at": "2026-12-22T21:05:02.102881+00:00",
   "currency": "EGP",
   "stocks": [
     {
@@ -1497,12 +1497,12 @@
         }
       ],
       "short_term": {
-        "signal": "buy",
-        "confidence": 0.359,
-        "score": 0.015,
-        "prob_buy": 0.359,
-        "prob_hold": 0.298,
-        "prob_sell": 0.343,
+        "signal": "sell",
+        "confidence": 0.381,
+        "score": -0.075,
+        "prob_buy": 0.306,
+        "prob_hold": 0.313,
+        "prob_sell": 0.381,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -1510,8 +1510,8 @@
         ],
         "risk": {
           "entry": 125.5,
-          "stop_loss": 122.45,
-          "take_profit": 128.64,
+          "stop_loss": 128.55,
+          "take_profit": 122.36,
           "atr_pct": 1.62,
           "level": "low"
         },
@@ -1525,11 +1525,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.562,
-        "score": 0.207,
-        "prob_buy": 0.323,
-        "prob_hold": 0.562,
-        "prob_sell": 0.116,
+        "confidence": 0.567,
+        "score": 0.16,
+        "prob_buy": 0.296,
+        "prob_hold": 0.567,
+        "prob_sell": 0.137,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -3046,12 +3046,12 @@
         }
       ],
       "short_term": {
-        "signal": "buy",
-        "confidence": 0.395,
-        "score": 0.146,
-        "prob_buy": 0.395,
-        "prob_hold": 0.355,
-        "prob_sell": 0.25,
+        "signal": "hold",
+        "confidence": 0.367,
+        "score": -0.002,
+        "prob_buy": 0.315,
+        "prob_hold": 0.367,
+        "prob_sell": 0.318,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
@@ -3060,8 +3060,8 @@
         ],
         "risk": {
           "entry": 5.52,
-          "stop_loss": 5.21,
-          "take_profit": 5.66,
+          "stop_loss": null,
+          "take_profit": null,
           "atr_pct": 3.7,
           "level": "medium"
         },
@@ -3075,11 +3075,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.659,
-        "score": 0.566,
-        "prob_buy": 0.659,
-        "prob_hold": 0.247,
-        "prob_sell": 0.093,
+        "confidence": 0.625,
+        "score": 0.499,
+        "prob_buy": 0.625,
+        "prob_hold": 0.249,
+        "prob_sell": 0.126,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
@@ -4598,11 +4598,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.38,
-        "score": -0.037,
-        "prob_buy": 0.291,
-        "prob_hold": 0.38,
-        "prob_sell": 0.329,
+        "confidence": 0.425,
+        "score": -0.018,
+        "prob_buy": 0.278,
+        "prob_hold": 0.425,
+        "prob_sell": 0.296,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -4626,11 +4626,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.416,
-        "score": -0.104,
-        "prob_buy": 0.24,
-        "prob_hold": 0.416,
-        "prob_sell": 0.344,
+        "confidence": 0.406,
+        "score": -0.06,
+        "prob_buy": 0.267,
+        "prob_hold": 0.406,
+        "prob_sell": 0.327,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -6149,11 +6149,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.38,
-        "score": -0.037,
-        "prob_buy": 0.292,
-        "prob_hold": 0.38,
-        "prob_sell": 0.329,
+        "confidence": 0.387,
+        "score": -0.074,
+        "prob_buy": 0.269,
+        "prob_hold": 0.387,
+        "prob_sell": 0.344,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -6176,11 +6176,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.408,
-        "score": -0.223,
-        "prob_buy": 0.184,
-        "prob_hold": 0.408,
-        "prob_sell": 0.407,
+        "confidence": 0.46,
+        "score": -0.233,
+        "prob_buy": 0.153,
+        "prob_hold": 0.46,
+        "prob_sell": 0.387,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -7698,11 +7698,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.383,
-        "score": -0.012,
-        "prob_buy": 0.302,
-        "prob_hold": 0.383,
-        "prob_sell": 0.314,
+        "confidence": 0.413,
+        "score": -0.073,
+        "prob_buy": 0.257,
+        "prob_hold": 0.413,
+        "prob_sell": 0.33,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -7726,11 +7726,11 @@
       },
       "long_term": {
         "signal": "sell",
-        "confidence": 0.542,
-        "score": -0.388,
-        "prob_buy": 0.155,
-        "prob_hold": 0.303,
-        "prob_sell": 0.542,
+        "confidence": 0.468,
+        "score": -0.279,
+        "prob_buy": 0.19,
+        "prob_hold": 0.342,
+        "prob_sell": 0.468,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -9248,12 +9248,12 @@
         }
       ],
       "short_term": {
-        "signal": "sell",
-        "confidence": 0.395,
-        "score": -0.114,
-        "prob_buy": 0.28,
-        "prob_hold": 0.325,
-        "prob_sell": 0.395,
+        "signal": "hold",
+        "confidence": 0.362,
+        "score": -0.067,
+        "prob_buy": 0.286,
+        "prob_hold": 0.362,
+        "prob_sell": 0.352,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -9262,8 +9262,8 @@
         ],
         "risk": {
           "entry": 116.99,
-          "stop_loss": 123.12,
-          "take_profit": 114.07,
+          "stop_loss": null,
+          "take_profit": null,
           "atr_pct": 3.49,
           "level": "medium"
         },
@@ -9277,11 +9277,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.526,
-        "score": 0.432,
-        "prob_buy": 0.526,
-        "prob_hold": 0.381,
-        "prob_sell": 0.093,
+        "confidence": 0.554,
+        "score": 0.416,
+        "prob_buy": 0.554,
+        "prob_hold": 0.308,
+        "prob_sell": 0.138,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -10800,11 +10800,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.36,
-        "score": 0.076,
-        "prob_buy": 0.36,
-        "prob_hold": 0.356,
-        "prob_sell": 0.284,
+        "confidence": 0.38,
+        "score": 0.118,
+        "prob_buy": 0.38,
+        "prob_hold": 0.359,
+        "prob_sell": 0.262,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -10826,11 +10826,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.456,
-        "score": -0.065,
-        "prob_buy": 0.239,
-        "prob_hold": 0.456,
-        "prob_sell": 0.305,
+        "confidence": 0.405,
+        "score": -0.096,
+        "prob_buy": 0.25,
+        "prob_hold": 0.405,
+        "prob_sell": 0.345,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -12347,11 +12347,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.444,
-        "score": -0.041,
-        "prob_buy": 0.257,
-        "prob_hold": 0.444,
-        "prob_sell": 0.298,
+        "confidence": 0.419,
+        "score": -0.027,
+        "prob_buy": 0.277,
+        "prob_hold": 0.419,
+        "prob_sell": 0.304,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -12374,11 +12374,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.491,
-        "score": 0.068,
-        "prob_buy": 0.288,
-        "prob_hold": 0.491,
-        "prob_sell": 0.22,
+        "confidence": 0.482,
+        "score": 0.1,
+        "prob_buy": 0.309,
+        "prob_hold": 0.482,
+        "prob_sell": 0.209,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -13896,11 +13896,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.402,
-        "score": 0.13,
-        "prob_buy": 0.402,
-        "prob_hold": 0.327,
-        "prob_sell": 0.272,
+        "confidence": 0.387,
+        "score": 0.129,
+        "prob_buy": 0.387,
+        "prob_hold": 0.355,
+        "prob_sell": 0.258,
         "reasons": [
           "RSI عند 26 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -13924,11 +13924,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.73,
-        "score": 0.616,
-        "prob_buy": 0.73,
-        "prob_hold": 0.156,
-        "prob_sell": 0.114,
+        "confidence": 0.67,
+        "score": 0.487,
+        "prob_buy": 0.67,
+        "prob_hold": 0.147,
+        "prob_sell": 0.183,
         "reasons": [
           "RSI عند 26 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -15447,11 +15447,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.418,
-        "score": 0.143,
-        "prob_buy": 0.418,
-        "prob_hold": 0.306,
-        "prob_sell": 0.276,
+        "confidence": 0.373,
+        "score": 0.09,
+        "prob_buy": 0.373,
+        "prob_hold": 0.343,
+        "prob_sell": 0.284,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -15472,20 +15472,20 @@
         }
       },
       "long_term": {
-        "signal": "buy",
-        "confidence": 0.461,
-        "score": 0.115,
-        "prob_buy": 0.461,
-        "prob_hold": 0.193,
-        "prob_sell": 0.346,
+        "signal": "sell",
+        "confidence": 0.478,
+        "score": -0.092,
+        "prob_buy": 0.386,
+        "prob_hold": 0.136,
+        "prob_sell": 0.478,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
         ],
         "risk": {
           "entry": 11.16,
-          "stop_loss": 10.67,
-          "take_profit": 12.28,
+          "stop_loss": 11.65,
+          "take_profit": 10.04,
           "atr_pct": 2.95,
           "level": "medium"
         },
@@ -16994,11 +16994,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.39,
-        "score": 0.12,
-        "prob_buy": 0.39,
-        "prob_hold": 0.341,
-        "prob_sell": 0.269,
+        "confidence": 0.368,
+        "score": 0.076,
+        "prob_buy": 0.368,
+        "prob_hold": 0.34,
+        "prob_sell": 0.292,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -17020,11 +17020,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.479,
-        "score": -0.021,
-        "prob_buy": 0.25,
-        "prob_hold": 0.479,
-        "prob_sell": 0.271,
+        "confidence": 0.441,
+        "score": -0.037,
+        "prob_buy": 0.261,
+        "prob_hold": 0.441,
+        "prob_sell": 0.298,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -18541,11 +18541,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.406,
-        "score": 0.198,
-        "prob_buy": 0.406,
-        "prob_hold": 0.387,
-        "prob_sell": 0.207,
+        "confidence": 0.428,
+        "score": 0.224,
+        "prob_buy": 0.428,
+        "prob_hold": 0.367,
+        "prob_sell": 0.204,
         "reasons": [
           "RSI عند 19 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -18570,11 +18570,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.735,
-        "score": 0.682,
-        "prob_buy": 0.735,
-        "prob_hold": 0.211,
-        "prob_sell": 0.053,
+        "confidence": 0.726,
+        "score": 0.678,
+        "prob_buy": 0.726,
+        "prob_hold": 0.227,
+        "prob_sell": 0.048,
         "reasons": [
           "RSI عند 19 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -20094,11 +20094,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.429,
-        "score": 0.23,
-        "prob_buy": 0.429,
-        "prob_hold": 0.373,
-        "prob_sell": 0.199,
+        "confidence": 0.401,
+        "score": 0.2,
+        "prob_buy": 0.401,
+        "prob_hold": 0.398,
+        "prob_sell": 0.201,
         "reasons": [
           "RSI عند 26 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -20122,11 +20122,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.665,
-        "score": 0.521,
-        "prob_buy": 0.665,
-        "prob_hold": 0.191,
-        "prob_sell": 0.144,
+        "confidence": 0.621,
+        "score": 0.464,
+        "prob_buy": 0.621,
+        "prob_hold": 0.222,
+        "prob_sell": 0.157,
         "reasons": [
           "RSI عند 26 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -21645,11 +21645,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.386,
-        "score": 0.101,
-        "prob_buy": 0.386,
-        "prob_hold": 0.329,
-        "prob_sell": 0.285,
+        "confidence": 0.404,
+        "score": 0.144,
+        "prob_buy": 0.404,
+        "prob_hold": 0.336,
+        "prob_sell": 0.26,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
@@ -21672,11 +21672,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.519,
-        "score": 0.363,
-        "prob_buy": 0.519,
-        "prob_hold": 0.325,
-        "prob_sell": 0.156,
+        "confidence": 0.55,
+        "score": 0.373,
+        "prob_buy": 0.55,
+        "prob_hold": 0.272,
+        "prob_sell": 0.177,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق متوسط 200 يوم (اتجاه طويل إيجابي)",
@@ -23193,12 +23193,12 @@
         }
       ],
       "short_term": {
-        "signal": "sell",
-        "confidence": 0.364,
-        "score": -0.054,
-        "prob_buy": 0.31,
-        "prob_hold": 0.326,
-        "prob_sell": 0.364,
+        "signal": "buy",
+        "confidence": 0.351,
+        "score": 0.019,
+        "prob_buy": 0.351,
+        "prob_hold": 0.318,
+        "prob_sell": 0.331,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -23208,8 +23208,8 @@
         ],
         "risk": {
           "entry": 145.51,
-          "stop_loss": 151.53,
-          "take_profit": 141.87,
+          "stop_loss": 139.49,
+          "take_profit": 149.15,
           "atr_pct": 2.76,
           "level": "medium"
         },
@@ -23223,11 +23223,11 @@
       },
       "long_term": {
         "signal": "sell",
-        "confidence": 0.633,
-        "score": -0.493,
-        "prob_buy": 0.14,
-        "prob_hold": 0.227,
-        "prob_sell": 0.633,
+        "confidence": 0.642,
+        "score": -0.525,
+        "prob_buy": 0.118,
+        "prob_hold": 0.24,
+        "prob_sell": 0.642,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -24747,11 +24747,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.418,
-        "score": 0.054,
-        "prob_buy": 0.318,
-        "prob_hold": 0.418,
-        "prob_sell": 0.264,
+        "confidence": 0.423,
+        "score": 0.079,
+        "prob_buy": 0.328,
+        "prob_hold": 0.423,
+        "prob_sell": 0.249,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -24775,11 +24775,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.451,
-        "score": -0.09,
-        "prob_buy": 0.23,
-        "prob_hold": 0.451,
-        "prob_sell": 0.32,
+        "confidence": 0.477,
+        "score": -0.104,
+        "prob_buy": 0.209,
+        "prob_hold": 0.477,
+        "prob_sell": 0.313,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر فوق المتوسطين 50 و200 (اتجاه صاعد قوي)",
@@ -26298,11 +26298,11 @@
       ],
       "short_term": {
         "signal": "sell",
-        "confidence": 0.382,
-        "score": -0.091,
-        "prob_buy": 0.291,
-        "prob_hold": 0.327,
-        "prob_sell": 0.382,
+        "confidence": 0.436,
+        "score": -0.208,
+        "prob_buy": 0.229,
+        "prob_hold": 0.335,
+        "prob_sell": 0.436,
         "reasons": [
           "MFI عند 99 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD سلبي (زخم هابط)",
@@ -26326,12 +26326,12 @@
         }
       },
       "long_term": {
-        "signal": "sell",
-        "confidence": 0.411,
-        "score": -0.175,
-        "prob_buy": 0.237,
-        "prob_hold": 0.352,
-        "prob_sell": 0.411,
+        "signal": "hold",
+        "confidence": 0.338,
+        "score": 0.008,
+        "prob_buy": 0.335,
+        "prob_hold": 0.338,
+        "prob_sell": 0.327,
         "reasons": [
           "MFI عند 99 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD سلبي (زخم هابط)",
@@ -26341,8 +26341,8 @@
         ],
         "risk": {
           "entry": 133.9,
-          "stop_loss": 137.84,
-          "take_profit": 120.51,
+          "stop_loss": null,
+          "take_profit": null,
           "atr_pct": 1.96,
           "level": "low"
         },
@@ -27851,11 +27851,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.413,
-        "score": 0.163,
-        "prob_buy": 0.413,
-        "prob_hold": 0.337,
-        "prob_sell": 0.25,
+        "confidence": 0.38,
+        "score": 0.061,
+        "prob_buy": 0.38,
+        "prob_hold": 0.3,
+        "prob_sell": 0.319,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -27879,11 +27879,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.523,
-        "score": 0.344,
-        "prob_buy": 0.41,
-        "prob_hold": 0.523,
-        "prob_sell": 0.066,
+        "confidence": 0.493,
+        "score": 0.41,
+        "prob_buy": 0.458,
+        "prob_hold": 0.493,
+        "prob_sell": 0.049,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -29402,11 +29402,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.426,
-        "score": 0.173,
-        "prob_buy": 0.426,
-        "prob_hold": 0.321,
-        "prob_sell": 0.253,
+        "confidence": 0.381,
+        "score": 0.118,
+        "prob_buy": 0.381,
+        "prob_hold": 0.356,
+        "prob_sell": 0.263,
         "reasons": [
           "RSI عند 30 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -29431,11 +29431,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.478,
-        "score": 0.054,
-        "prob_buy": 0.288,
-        "prob_hold": 0.478,
-        "prob_sell": 0.234,
+        "confidence": 0.453,
+        "score": 0.051,
+        "prob_buy": 0.299,
+        "prob_hold": 0.453,
+        "prob_sell": 0.248,
         "reasons": [
           "RSI عند 30 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -30955,11 +30955,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.418,
-        "score": 0.167,
-        "prob_buy": 0.418,
-        "prob_hold": 0.331,
-        "prob_sell": 0.251,
+        "confidence": 0.401,
+        "score": 0.144,
+        "prob_buy": 0.401,
+        "prob_hold": 0.341,
+        "prob_sell": 0.258,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -30982,11 +30982,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.479,
-        "score": 0.176,
-        "prob_buy": 0.479,
-        "prob_hold": 0.217,
-        "prob_sell": 0.303,
+        "confidence": 0.543,
+        "score": 0.294,
+        "prob_buy": 0.543,
+        "prob_hold": 0.209,
+        "prob_sell": 0.249,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -31035,7 +31035,7 @@
         "obv_sma_20": 227125606.9,
         "roc_10": -3.05,
         "atr": 0.68,
-        "adx": 18.8,
+        "adx": 19.27,
         "williams_r": -72.73,
         "mfi": 45.65,
         "cmf": -0.32
@@ -32504,11 +32504,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.449,
-        "score": 0.149,
-        "prob_buy": 0.35,
-        "prob_hold": 0.449,
-        "prob_sell": 0.201,
+        "confidence": 0.467,
+        "score": 0.14,
+        "prob_buy": 0.337,
+        "prob_hold": 0.467,
+        "prob_sell": 0.197,
         "reasons": [
           "RSI عند 24 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -32534,11 +32534,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.533,
-        "score": -0.048,
-        "prob_buy": 0.21,
-        "prob_hold": 0.533,
-        "prob_sell": 0.257,
+        "confidence": 0.521,
+        "score": -0.038,
+        "prob_buy": 0.221,
+        "prob_hold": 0.521,
+        "prob_sell": 0.259,
         "reasons": [
           "RSI عند 24 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -34059,11 +34059,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.397,
-        "score": -0.048,
-        "prob_buy": 0.277,
-        "prob_hold": 0.397,
-        "prob_sell": 0.325,
+        "confidence": 0.365,
+        "score": -0.026,
+        "prob_buy": 0.304,
+        "prob_hold": 0.365,
+        "prob_sell": 0.33,
         "reasons": [
           "MFI عند 88 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD إيجابي (زخم صاعد)",
@@ -34087,11 +34087,11 @@
       },
       "long_term": {
         "signal": "hold",
-        "confidence": 0.416,
-        "score": 0.099,
-        "prob_buy": 0.342,
-        "prob_hold": 0.416,
-        "prob_sell": 0.242,
+        "confidence": 0.455,
+        "score": 0.183,
+        "prob_buy": 0.364,
+        "prob_hold": 0.455,
+        "prob_sell": 0.181,
         "reasons": [
           "MFI عند 88 (تدفق شرائي مشبع — احتمال تصحيح)",
           "MACD إيجابي (زخم صاعد)",
@@ -35610,11 +35610,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.391,
-        "score": 0.17,
-        "prob_buy": 0.391,
-        "prob_hold": 0.389,
-        "prob_sell": 0.22,
+        "confidence": 0.389,
+        "score": 0.143,
+        "prob_buy": 0.389,
+        "prob_hold": 0.364,
+        "prob_sell": 0.246,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -35637,11 +35637,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.441,
-        "score": 0.226,
-        "prob_buy": 0.441,
-        "prob_hold": 0.345,
-        "prob_sell": 0.215,
+        "confidence": 0.541,
+        "score": 0.363,
+        "prob_buy": 0.541,
+        "prob_hold": 0.282,
+        "prob_sell": 0.178,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
@@ -37159,11 +37159,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.425,
-        "score": 0.21,
-        "prob_buy": 0.425,
-        "prob_hold": 0.359,
-        "prob_sell": 0.216,
+        "confidence": 0.401,
+        "score": 0.177,
+        "prob_buy": 0.401,
+        "prob_hold": 0.375,
+        "prob_sell": 0.224,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -37185,11 +37185,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.759,
-        "score": 0.718,
-        "prob_buy": 0.759,
-        "prob_hold": 0.2,
-        "prob_sell": 0.041,
+        "confidence": 0.768,
+        "score": 0.707,
+        "prob_buy": 0.768,
+        "prob_hold": 0.171,
+        "prob_sell": 0.061,
         "reasons": [
           "MACD إيجابي (زخم صاعد)",
           "السعر تحت المتوسطين 50 و200 (اتجاه هابط)"
@@ -38706,11 +38706,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.48,
-        "score": 0.259,
-        "prob_buy": 0.48,
-        "prob_hold": 0.299,
-        "prob_sell": 0.221,
+        "confidence": 0.422,
+        "score": 0.118,
+        "prob_buy": 0.422,
+        "prob_hold": 0.275,
+        "prob_sell": 0.304,
         "reasons": [
           "RSI عند 17 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD إيجابي (زخم صاعد)",
@@ -38736,11 +38736,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.651,
-        "score": 0.536,
-        "prob_buy": 0.651,
-        "prob_hold": 0.235,
-        "prob_sell": 0.114,
+        "confidence": 0.646,
+        "score": 0.545,
+        "prob_buy": 0.646,
+        "prob_hold": 0.253,
+        "prob_sell": 0.101,
         "reasons": [
           "RSI عند 17 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD إيجابي (زخم صاعد)",
@@ -40261,11 +40261,11 @@
       ],
       "short_term": {
         "signal": "buy",
-        "confidence": 0.398,
-        "score": 0.159,
-        "prob_buy": 0.398,
-        "prob_hold": 0.363,
-        "prob_sell": 0.239,
+        "confidence": 0.407,
+        "score": 0.137,
+        "prob_buy": 0.407,
+        "prob_hold": 0.323,
+        "prob_sell": 0.27,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -40288,11 +40288,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.601,
-        "score": 0.432,
-        "prob_buy": 0.601,
-        "prob_hold": 0.231,
-        "prob_sell": 0.168,
+        "confidence": 0.566,
+        "score": 0.384,
+        "prob_buy": 0.566,
+        "prob_hold": 0.253,
+        "prob_sell": 0.182,
         "reasons": [
           "MACD سلبي (زخم هابط)",
           "السعر تحت متوسط 200 يوم (اتجاه طويل ضعيف)",
@@ -40341,7 +40341,7 @@
         "obv_sma_20": 4378449515.05,
         "roc_10": -3.29,
         "atr": 0.06,
-        "adx": 22.63,
+        "adx": 23.74,
         "williams_r": -80.0,
         "mfi": 27.04,
         "cmf": -0.19
@@ -41810,11 +41810,11 @@
       ],
       "short_term": {
         "signal": "hold",
-        "confidence": 0.438,
-        "score": 0.073,
-        "prob_buy": 0.317,
-        "prob_hold": 0.438,
-        "prob_sell": 0.244,
+        "confidence": 0.415,
+        "score": 0.023,
+        "prob_buy": 0.304,
+        "prob_hold": 0.415,
+        "prob_sell": 0.281,
         "reasons": [
           "RSI عند 27 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -41839,11 +41839,11 @@
       },
       "long_term": {
         "signal": "buy",
-        "confidence": 0.835,
-        "score": 0.778,
-        "prob_buy": 0.835,
-        "prob_hold": 0.107,
-        "prob_sell": 0.058,
+        "confidence": 0.836,
+        "score": 0.765,
+        "prob_buy": 0.836,
+        "prob_hold": 0.092,
+        "prob_sell": 0.072,
         "reasons": [
           "RSI عند 27 (تشبّع بيعي — فرصة شراء محتملة)",
           "MACD سلبي (زخم هابط)",
@@ -41873,35 +41873,35 @@
     "name": "الذهب",
     "currency": "EGP",
     "unit": "جرام",
-    "date": "2026-12-21",
-    "ounce_usd": 3634.6,
-    "usd_egp": 53.87,
+    "date": "2026-12-22",
+    "ounce_usd": 3612.1,
+    "usd_egp": 53.77,
     "grams": {
-      "24k": 6294.98,
-      "22k": 5770.4,
-      "21k": 5508.11,
-      "18k": 4721.23
+      "24k": 6244.4,
+      "22k": 5724.03,
+      "21k": 5463.85,
+      "18k": 4683.3
     },
-    "price_21k": 5508.11,
-    "change_pct": -1.65,
+    "price_21k": 5463.85,
+    "change_pct": 1.51,
     "short_term": {
-      "signal": "hold",
-      "confidence": 0.402,
-      "score": 0.052,
-      "prob_buy": 0.236,
-      "prob_hold": 0.564,
-      "prob_sell": 0.2,
+      "signal": "sell",
+      "confidence": 0.618,
+      "score": -0.268,
+      "prob_buy": 0.2,
+      "prob_hold": 0.273,
+      "prob_sell": 0.527,
       "reasons": [
-        "MACD إيجابي (زخم صاعد)",
+        "MACD سلبي (زخم هابط)",
         "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-        "ADX عند 18 (السوق يتأرجح — لا اتجاه واضح)",
+        "ADX عند 19 (السوق يتأرجح — لا اتجاه واضح)",
         "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
       ],
       "risk": {
-        "entry": 5508.11,
-        "stop_loss": null,
-        "take_profit": null,
-        "atr_pct": 3.24,
+        "entry": 5463.85,
+        "stop_loss": 5739.71,
+        "take_profit": 5354.57,
+        "atr_pct": 3.37,
         "level": "medium"
       },
       "source": "rule",
@@ -41913,23 +41913,23 @@
       }
     },
     "long_term": {
-      "signal": "hold",
-      "confidence": 0.403,
-      "score": -0.053,
+      "signal": "sell",
+      "confidence": 0.723,
+      "score": -0.373,
       "prob_buy": 0.2,
-      "prob_hold": 0.563,
-      "prob_sell": 0.237,
+      "prob_hold": 0.199,
+      "prob_sell": 0.601,
       "reasons": [
-        "MACD إيجابي (زخم صاعد)",
+        "MACD سلبي (زخم هابط)",
         "السعر تحت المتوسطين 50 و200 (اتجاه هابط)",
-        "ADX عند 18 (السوق يتأرجح — لا اتجاه واضح)",
+        "ADX عند 19 (السوق يتأرجح — لا اتجاه واضح)",
         "Williams %R في منطقة تشبّع بيعي (انتعاش محتمل)"
       ],
       "risk": {
-        "entry": 5508.11,
-        "stop_loss": null,
-        "take_profit": null,
-        "atr_pct": 3.24,
+        "entry": 5463.85,
+        "stop_loss": 5739.71,
+        "take_profit": 5026.74,
+        "atr_pct": 3.37,
         "level": "medium"
       },
       "source": "rule",
@@ -41941,17 +41941,13 @@
       }
     },
     "indicators": {
-      "rsi": 48.45,
-      "macd": -75.42,
-      "sma_50": 5909.02,
-      "sma_200": 6317.42,
-      "atr": 178.72
+      "rsi": 45.87,
+      "macd": -90.33,
+      "sma_50": 5892.27,
+      "sma_200": 6307.7,
+      "atr": 183.91
     },
     "history": [
-      {
-        "date": "2025-07-11",
-        "close": 4682.34
-      },
       {
         "date": "2025-07-14",
         "close": 4679.54
@@ -43406,7 +43402,11 @@
       },
       {
         "date": "2026-12-21",
-        "close": 5508.11
+        "close": 5382.8
+      },
+      {
+        "date": "2026-12-22",
+        "close": 5463.85
       }
     ]
   },
